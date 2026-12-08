@@ -1,0 +1,3068 @@
+{
+  "canonical_sha256": "fc7d939931bdfb749d12d4933a8c2bec8d1186d539b857182bffd1bc1f9dfaaa",
+  "event_chain": {
+    "errors_count": 0,
+    "events_count": 21,
+    "valid": true
+  },
+  "fhir_safr": {
+    "conformant": true,
+    "errors_count": 0,
+    "facility": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada"
+  },
+  "generated_at_utc": "2026-12-07T22:54:04Z",
+  "input_seal": {
+    "canonical_sha256": "9ce37d7253ffae577e00bc8c8d343ae3d76b00b2c05cfabc0ae97fbdec842a64",
+    "inputs": [
+      {
+        "bytes": 1195692,
+        "file": "deis_rem20_chile_2025_2026.csv",
+        "sha256": "a6c4425f8f8d2657b24e010bae2ce6d1cbbfce989e9c9a26c39793f3e40c75cd"
+      }
+    ],
+    "schema": "valar-input-seal/1",
+    "sealed_at_utc": "2026-12-07T22:54:02Z"
+  },
+  "intra_hospital_2026": {
+    "canonical_sha256": "a3f3270fb3b49e2e708500d8f4dd2a96a4dda904bec1a0853e650a834d684ccc",
+    "conservation": {
+      "bed_days_delta": "0",
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "saturated_days_delta": "0"
+    },
+    "exit_block_coupling": {
+      "p_uci_ge85_given_uti_ge85_counts": "146/190",
+      "p_uci_ge85_given_uti_ge85_pct": "76.84",
+      "p_uci_ge85_given_uti_lt85_counts": "15/40",
+      "p_uci_ge85_given_uti_lt85_pct": "37.50",
+      "p_uti_ge85_given_medios_ge85_counts": "180/202",
+      "p_uti_ge85_given_medios_ge85_pct": "89.11",
+      "p_uti_ge85_given_medios_lt85_counts": "19/58",
+      "p_uti_ge85_given_medios_lt85_pct": "32.76"
+    },
+    "latest_month_rm_dual_lock": {
+      "dual_lock_hospitals_count": 13,
+      "hospitals": [
+        {
+          "hospital_id": "109100",
+          "hospital_name": "Complejo Hospitalario San José (Santiago, Independencia)",
+          "uci_405_pct": "98.39",
+          "uti_406_pct": "96.06"
+        },
+        {
+          "hospital_id": "110100",
+          "hospital_name": "Hospital San Juan de Dios (Santiago, Santiago)",
+          "uci_405_pct": "95.67",
+          "uti_406_pct": "96.73"
+        },
+        {
+          "hospital_id": "110120",
+          "hospital_name": "Hospital  Félix Bulnes Cerda",
+          "uci_405_pct": "92.11",
+          "uti_406_pct": "96.06"
+        },
+        {
+          "hospital_id": "111101",
+          "hospital_name": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+          "uci_405_pct": "99.82",
+          "uti_406_pct": "98.39"
+        },
+        {
+          "hospital_id": "111195",
+          "hospital_name": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+          "uci_405_pct": "99.43",
+          "uti_406_pct": "98.30"
+        },
+        {
+          "hospital_id": "112100",
+          "hospital_name": "Hospital Del Salvador de Santiago",
+          "uci_405_pct": "91.37",
+          "uti_406_pct": "95.16"
+        },
+        {
+          "hospital_id": "112103",
+          "hospital_name": "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica",
+          "uci_405_pct": "87.09",
+          "uti_406_pct": "88.10"
+        },
+        {
+          "hospital_id": "113100",
+          "hospital_name": "Hospital Barros Luco Trudeau (Santiago, San Miguel)",
+          "uci_405_pct": "91.83",
+          "uti_406_pct": "92.79"
+        },
+        {
+          "hospital_id": "113180",
+          "hospital_name": "Hospital El Pino (Santiago, San Bernardo)",
+          "uci_405_pct": "97.72",
+          "uti_406_pct": "98.96"
+        },
+        {
+          "hospital_id": "113190",
+          "hospital_name": "Hospital Parroquial de San Bernardo (D)",
+          "uci_405_pct": "91.53",
+          "uti_406_pct": "100.00"
+        },
+        {
+          "hospital_id": "114101",
+          "hospital_name": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+          "uci_405_pct": "95.90",
+          "uti_406_pct": "99.02"
+        },
+        {
+          "hospital_id": "114103",
+          "hospital_name": "Hospital Padre Alberto Hurtado (San Ramón)",
+          "uci_405_pct": "96.24",
+          "uti_406_pct": "97.50"
+        },
+        {
+          "hospital_id": "114105",
+          "hospital_name": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+          "uci_405_pct": "94.22",
+          "uti_406_pct": "95.91"
+        }
+      ],
+      "period": "2026-10"
+    },
+    "prolonged_los_wards_ge90d": [
+      {
+        "bed_days_occupied": "15340",
+        "effective_los_days": "136.96",
+        "ward_code": "420",
+        "ward_name": "Área Psiquiatría Adulto Larga estadía"
+      },
+      {
+        "bed_days_occupied": "15833",
+        "effective_los_days": "304.48",
+        "ward_code": "423",
+        "ward_name": "Área Psiquiatría Forense Adulto evaluación e inicio tto."
+      },
+      {
+        "bed_days_occupied": "12092",
+        "effective_los_days": "366.42",
+        "ward_code": "424",
+        "ward_name": "Área Psiquiatría Forense Adulto tratamiento"
+      },
+      {
+        "bed_days_occupied": "7381",
+        "effective_los_days": "263.61",
+        "ward_code": "427",
+        "ward_name": "Área Sociosanitaria Adulto"
+      }
+    ],
+    "quarantined_rows": 36,
+    "raw_rows": 3040,
+    "schema": "valar-module-a1-intra-hospital/1",
+    "source_csv": "deis_rem20_chile_2025_2026.csv",
+    "top10_hospitals_saturated_share_pct": "61.52",
+    "top6_wards_saturated_share_pct": "83.68",
+    "top_saturated_wards": [
+      {
+        "cumulative_saturated_pct": "29.15",
+        "occupancy_pct": "93.44",
+        "rank": 1,
+        "saturated_bed_days": "579190",
+        "share_of_saturated_pct": "29.15",
+        "total_bed_days": "666073",
+        "ward_code": "404",
+        "ward_name": "Área Médico-Quirúrgico Cuidados Medios"
+      },
+      {
+        "cumulative_saturated_pct": "46.80",
+        "occupancy_pct": "94.11",
+        "rank": 2,
+        "saturated_bed_days": "350735",
+        "share_of_saturated_pct": "17.65",
+        "total_bed_days": "387227",
+        "ward_code": "402",
+        "ward_name": "Área Médica Adulto Cuidados Medios"
+      },
+      {
+        "cumulative_saturated_pct": "59.24",
+        "occupancy_pct": "86.10",
+        "rank": 3,
+        "saturated_bed_days": "247343",
+        "share_of_saturated_pct": "12.45",
+        "total_bed_days": "341242",
+        "ward_code": "403",
+        "ward_name": "Área Médico-Quirúrgico Cuidados Básicos"
+      },
+      {
+        "cumulative_saturated_pct": "71.14",
+        "occupancy_pct": "93.14",
+        "rank": 4,
+        "saturated_bed_days": "236490",
+        "share_of_saturated_pct": "11.90",
+        "total_bed_days": "272866",
+        "ward_code": "406",
+        "ward_name": "Área Cuidados Intermedios Adultos"
+      },
+      {
+        "cumulative_saturated_pct": "77.95",
+        "occupancy_pct": "95.24",
+        "rank": 5,
+        "saturated_bed_days": "135303",
+        "share_of_saturated_pct": "6.81",
+        "total_bed_days": "138600",
+        "ward_code": "418",
+        "ward_name": "Área Psiquiatría Adulto Corta estadía"
+      },
+      {
+        "cumulative_saturated_pct": "83.68",
+        "occupancy_pct": "90.69",
+        "rank": 6,
+        "saturated_bed_days": "113933",
+        "share_of_saturated_pct": "5.73",
+        "total_bed_days": "140712",
+        "ward_code": "405",
+        "ward_name": "Área Cuidados Intensivos Adultos"
+      },
+      {
+        "cumulative_saturated_pct": "88.41",
+        "occupancy_pct": "84.99",
+        "rank": 7,
+        "saturated_bed_days": "93940",
+        "share_of_saturated_pct": "4.73",
+        "total_bed_days": "144654",
+        "ward_code": "401",
+        "ward_name": "Área Médica Adulto Cuidados Básicos"
+      },
+      {
+        "cumulative_saturated_pct": "90.02",
+        "occupancy_pct": "79.66",
+        "rank": 8,
+        "saturated_bed_days": "31967",
+        "share_of_saturated_pct": "1.61",
+        "total_bed_days": "75425",
+        "ward_code": "415",
+        "ward_name": "Área Neonatología Cuidados Intermedios"
+      }
+    ],
+    "total_bed_days": "2919117",
+    "total_saturated_bed_days": "1987216",
+    "unique_hospitals": 47,
+    "unique_wards": 28,
+    "valid_rows": 3004,
+    "year": "2026"
+  },
+  "osorno_adult_icu_405": {
+    "area_code": "405",
+    "area_label": "Área Cuidados Intensivos Adultos",
+    "capacity_drop_alerts": [],
+    "conservation": {
+      "conserved": true,
+      "dias_camas_disponibles_delta": "0",
+      "dias_camas_ocupadas_delta": "0",
+      "row_accounting_delta": "0"
+    },
+    "expected_cohort_size": 1,
+    "hidden_bottleneck_months": [],
+    "monthly_metrics": [
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "300",
+        "erlang_c": {
+          "effective_ward_los_days": "5.88",
+          "p_wait": "0.0446",
+          "rho": "0.6048",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-01",
+        "regional_occupancy_pct": "60.48",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "448",
+        "dias_camas_ocupadas": "249",
+        "erlang_c": {
+          "effective_ward_los_days": "8.59",
+          "p_wait": "0.0226",
+          "rho": "0.5558",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-02",
+        "regional_occupancy_pct": "55.58",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "212",
+        "erlang_c": {
+          "effective_ward_los_days": "6.84",
+          "p_wait": "0.0020",
+          "rho": "0.4274",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-03",
+        "regional_occupancy_pct": "42.74",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "308",
+        "erlang_c": {
+          "effective_ward_los_days": "10.27",
+          "p_wait": "0.0698",
+          "rho": "0.6417",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-04",
+        "regional_occupancy_pct": "64.17",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "376",
+        "erlang_c": {
+          "effective_ward_los_days": "7.23",
+          "p_wait": "0.2190",
+          "rho": "0.7581",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2025-05",
+        "regional_occupancy_pct": "75.81",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "477",
+        "dias_camas_ocupadas": "358",
+        "erlang_c": {
+          "effective_ward_los_days": "9.94",
+          "p_wait": "0.2055",
+          "rho": "0.7505",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2025-06",
+        "regional_occupancy_pct": "75.05",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "218",
+        "erlang_c": {
+          "effective_ward_los_days": "6.81",
+          "p_wait": "0.0027",
+          "rho": "0.4395",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-07",
+        "regional_occupancy_pct": "43.95",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "252",
+        "erlang_c": {
+          "effective_ward_los_days": "7.00",
+          "p_wait": "0.0104",
+          "rho": "0.5081",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-08",
+        "regional_occupancy_pct": "50.81",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "157",
+        "erlang_c": {
+          "effective_ward_los_days": "7.85",
+          "p_wait": "0.0001",
+          "rho": "0.3271",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-09",
+        "regional_occupancy_pct": "32.71",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "274",
+        "erlang_c": {
+          "effective_ward_los_days": "8.06",
+          "p_wait": "0.0214",
+          "rho": "0.5524",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-10",
+        "regional_occupancy_pct": "55.24",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "258",
+        "erlang_c": {
+          "effective_ward_los_days": "11.22",
+          "p_wait": "0.0170",
+          "rho": "0.5375",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-11",
+        "regional_occupancy_pct": "53.75",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "203",
+        "erlang_c": {
+          "effective_ward_los_days": "7.00",
+          "p_wait": "0.0013",
+          "rho": "0.4093",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2025-12",
+        "regional_occupancy_pct": "40.93",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "497",
+        "dias_camas_ocupadas": "290",
+        "erlang_c": {
+          "effective_ward_los_days": "6.44",
+          "p_wait": "0.0336",
+          "rho": "0.5835",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2026-01",
+        "regional_occupancy_pct": "58.35",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "448",
+        "dias_camas_ocupadas": "177",
+        "erlang_c": {
+          "effective_ward_los_days": "5.90",
+          "p_wait": "0.0009",
+          "rho": "0.3951",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2026-02",
+        "regional_occupancy_pct": "39.51",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "273",
+        "erlang_c": {
+          "effective_ward_los_days": "8.27",
+          "p_wait": "0.0208",
+          "rho": "0.5504",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2026-03",
+        "regional_occupancy_pct": "55.04",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "380",
+        "erlang_c": {
+          "effective_ward_los_days": "8.44",
+          "p_wait": "0.2863",
+          "rho": "0.7917",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2026-04",
+        "regional_occupancy_pct": "79.17",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "424",
+        "erlang_c": {
+          "effective_ward_los_days": "10.34",
+          "p_wait": "0.4472",
+          "rho": "0.8548",
+          "servers_c": "16",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 0,
+        "period": "2026-05",
+        "regional_occupancy_pct": "85.48",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "391",
+        "erlang_c": {
+          "effective_ward_los_days": "8.15",
+          "p_wait": "0.3393",
+          "rho": "0.8146",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2026-06",
+        "regional_occupancy_pct": "81.46",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "396",
+        "erlang_c": {
+          "effective_ward_los_days": "7.76",
+          "p_wait": "0.3012",
+          "rho": "0.7984",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2026-07",
+        "regional_occupancy_pct": "79.84",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "378",
+        "erlang_c": {
+          "effective_ward_los_days": "8.59",
+          "p_wait": "0.2264",
+          "rho": "0.7621",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 0,
+        "period": "2026-08",
+        "regional_occupancy_pct": "76.21",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "480",
+        "dias_camas_ocupadas": "433",
+        "erlang_c": {
+          "effective_ward_los_days": "10.83",
+          "p_wait": "0.5986",
+          "rho": "0.9021",
+          "servers_c": "16",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 0,
+        "period": "2026-09",
+        "regional_occupancy_pct": "90.21",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "496",
+        "dias_camas_ocupadas": "313",
+        "erlang_c": {
+          "effective_ward_los_days": "7.11",
+          "p_wait": "0.0617",
+          "rho": "0.6310",
+          "servers_c": "16",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 1,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 1,
+        "period": "2026-10",
+        "regional_occupancy_pct": "63.10",
+        "reporting_hospitals": 1,
+        "transfer_candidates": []
+      }
+    ],
+    "overflow_gt100_events": [],
+    "periods_count": 22,
+    "quarantined_rows": 0,
+    "raw_rows": 22,
+    "region": "OSORNO",
+    "stale_node_alerts": [],
+    "valid_rows": 22
+  },
+  "rm_adult_icu_405": {
+    "area_code": "405",
+    "area_label": "Área Cuidados Intensivos Adultos",
+    "capacity_drop_alerts": [
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "18.00",
+        "drop_pct": "22.51",
+        "node_id": "110120",
+        "node_label": "Hospital  Félix Bulnes Cerda",
+        "period": "2025-08",
+        "prev_baseline": "23.23",
+        "prev_period": "2025-07",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "4.45",
+        "drop_pct": "16.04",
+        "node_id": "110150",
+        "node_label": "Hospital San José (Melipilla)",
+        "period": "2025-10",
+        "prev_baseline": "5.30",
+        "prev_period": "2025-09",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "3.54",
+        "drop_pct": "25.79",
+        "node_id": "110150",
+        "node_label": "Hospital San José (Melipilla)",
+        "period": "2026-02",
+        "prev_baseline": "4.77",
+        "prev_period": "2026-01",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "17.48",
+        "drop_pct": "27.17",
+        "node_id": "111100",
+        "node_label": "Hospital Clínico San Borja Arriarán",
+        "period": "2026-08",
+        "prev_baseline": "24.00",
+        "prev_period": "2026-07",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "18.00",
+        "drop_pct": "25.00",
+        "node_id": "111101",
+        "node_label": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+        "period": "2025-05",
+        "prev_baseline": "24.00",
+        "prev_period": "2025-04",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "16.46",
+        "drop_pct": "21.84",
+        "node_id": "112103",
+        "node_label": "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica",
+        "period": "2026-02",
+        "prev_baseline": "21.06",
+        "prev_period": "2026-01",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "19.81",
+        "drop_pct": "17.46",
+        "node_id": "113180",
+        "node_label": "Hospital El Pino (Santiago, San Bernardo)",
+        "period": "2025-07",
+        "prev_baseline": "24.00",
+        "prev_period": "2025-06",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "8.00",
+        "drop_pct": "17.78",
+        "node_id": "113190",
+        "node_label": "Hospital Parroquial de San Bernardo (D)",
+        "period": "2025-10",
+        "prev_baseline": "9.73",
+        "prev_period": "2025-09",
+        "region": "RM_SANTIAGO"
+      }
+    ],
+    "conservation": {
+      "conserved": true,
+      "dias_camas_disponibles_delta": "0",
+      "dias_camas_ocupadas_delta": "0",
+      "row_accounting_delta": "0"
+    },
+    "expected_cohort_size": 19,
+    "hidden_bottleneck_months": [],
+    "monthly_metrics": [
+      {
+        "dias_camas_disponibles": "12601",
+        "dias_camas_ocupadas": "11020",
+        "erlang_c": {
+          "effective_ward_los_days": "8.60",
+          "p_wait": "0.0048",
+          "rho": "0.8745",
+          "servers_c": "406",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 11,
+        "hospitals_lt75": 5,
+        "period": "2025-01",
+        "regional_occupancy_pct": "87.45",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "97.38",
+            "spare_bed_days": "220",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "40.86"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "97.10",
+            "spare_bed_days": "79",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "52.41"
+          },
+          {
+            "from_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "from_occ_pct": "95.70",
+            "spare_bed_days": "66",
+            "to_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "to_occ_pct": "69.59"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "11050",
+        "dias_camas_ocupadas": "9532",
+        "erlang_c": {
+          "effective_ward_los_days": "9.18",
+          "p_wait": "0.0024",
+          "rho": "0.8626",
+          "servers_c": "395",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 10,
+        "hospitals_lt75": 5,
+        "period": "2025-02",
+        "regional_occupancy_pct": "86.26",
+        "reporting_hospitals": 18,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.47",
+            "spare_bed_days": "204",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "39.29"
+          },
+          {
+            "from_hospital": "Hospital El Pino (Santiago, San Bernardo)",
+            "from_occ_pct": "98.89",
+            "spare_bed_days": "72",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "54.43"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "97.25",
+            "spare_bed_days": "177",
+            "to_hospital": "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica",
+            "to_occ_pct": "66.79"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12666",
+        "dias_camas_ocupadas": "11278",
+        "erlang_c": {
+          "effective_ward_los_days": "9.04",
+          "p_wait": "0.0127",
+          "rho": "0.8904",
+          "servers_c": "409",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 12,
+        "hospitals_lt75": 2,
+        "period": "2025-03",
+        "regional_occupancy_pct": "89.04",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "96.96",
+            "spare_bed_days": "205",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "44.89"
+          },
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "96.58",
+            "spare_bed_days": "78",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "53.01"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12976",
+        "dias_camas_ocupadas": "11650",
+        "erlang_c": {
+          "effective_ward_los_days": "8.18",
+          "p_wait": "0.0165",
+          "rho": "0.8978",
+          "servers_c": "433",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 13,
+        "hospitals_lt75": 4,
+        "period": "2025-04",
+        "regional_occupancy_pct": "89.78",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "97.50",
+            "spare_bed_days": "66",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "60.00"
+          },
+          {
+            "from_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "from_occ_pct": "97.08",
+            "spare_bed_days": "105",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "70.83"
+          },
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "96.67",
+            "spare_bed_days": "120",
+            "to_hospital": "Hospital Dr. Luis Tisné B. (Santiago, Peñalolén)",
+            "to_occ_pct": "73.33"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13179",
+        "dias_camas_ocupadas": "12039",
+        "erlang_c": {
+          "effective_ward_los_days": "8.38",
+          "p_wait": "0.0411",
+          "rho": "0.9135",
+          "servers_c": "425",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 0,
+        "period": "2025-05",
+        "regional_occupancy_pct": "91.35",
+        "reporting_hospitals": 19,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "12984",
+        "dias_camas_ocupadas": "11978",
+        "erlang_c": {
+          "effective_ward_los_days": "9.18",
+          "p_wait": "0.0620",
+          "rho": "0.9225",
+          "servers_c": "433",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 1,
+        "period": "2025-06",
+        "regional_occupancy_pct": "92.25",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.31",
+            "spare_bed_days": "54",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "68.42"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13307",
+        "dias_camas_ocupadas": "12128",
+        "erlang_c": {
+          "effective_ward_los_days": "8.59",
+          "p_wait": "0.0361",
+          "rho": "0.9114",
+          "servers_c": "429",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 1,
+        "period": "2025-07",
+        "regional_occupancy_pct": "91.14",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "97.92",
+            "spare_bed_days": "146",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "60.75"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13197",
+        "dias_camas_ocupadas": "12010",
+        "erlang_c": {
+          "effective_ward_los_days": "8.32",
+          "p_wait": "0.0341",
+          "rho": "0.9101",
+          "servers_c": "426",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 1,
+        "period": "2025-08",
+        "regional_occupancy_pct": "91.01",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "97.57",
+            "spare_bed_days": "139",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "62.63"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12754",
+        "dias_camas_ocupadas": "11537",
+        "erlang_c": {
+          "effective_ward_los_days": "8.73",
+          "p_wait": "0.0256",
+          "rho": "0.9046",
+          "servers_c": "425",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 13,
+        "hospitals_lt75": 2,
+        "period": "2025-09",
+        "regional_occupancy_pct": "90.46",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "99.60",
+            "spare_bed_days": "159",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "55.83"
+          },
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.31",
+            "spare_bed_days": "94",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "67.81"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13210",
+        "dias_camas_ocupadas": "12116",
+        "erlang_c": {
+          "effective_ward_los_days": "8.86",
+          "p_wait": "0.0492",
+          "rho": "0.9172",
+          "servers_c": "426",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 15,
+        "hospitals_lt75": 3,
+        "period": "2025-10",
+        "regional_occupancy_pct": "91.72",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.34",
+            "spare_bed_days": "71",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "48.55"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "98.18",
+            "spare_bed_days": "159",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "57.26"
+          },
+          {
+            "from_hospital": "Hospital El Pino (Santiago, San Bernardo)",
+            "from_occ_pct": "97.72",
+            "spare_bed_days": "95",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "61.69"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12764",
+        "dias_camas_ocupadas": "11583",
+        "erlang_c": {
+          "effective_ward_los_days": "8.97",
+          "p_wait": "0.0299",
+          "rho": "0.9075",
+          "servers_c": "425",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 15,
+        "hospitals_lt75": 3,
+        "period": "2025-11",
+        "regional_occupancy_pct": "90.75",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "98.81",
+            "spare_bed_days": "161",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "55.28"
+          },
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "98.01",
+            "spare_bed_days": "52",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "61.76"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "97.99",
+            "spare_bed_days": "91",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "62.08"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13217",
+        "dias_camas_ocupadas": "11949",
+        "erlang_c": {
+          "effective_ward_los_days": "9.50",
+          "p_wait": "0.0247",
+          "rho": "0.9041",
+          "servers_c": "426",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 12,
+        "hospitals_lt75": 3,
+        "period": "2025-12",
+        "regional_occupancy_pct": "90.41",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "99.15",
+            "spare_bed_days": "136",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "45.16"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "98.74",
+            "spare_bed_days": "49",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "69.57"
+          },
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "98.58",
+            "spare_bed_days": "112",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "69.89"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13234",
+        "dias_camas_ocupadas": "11790",
+        "erlang_c": {
+          "effective_ward_los_days": "8.68",
+          "p_wait": "0.0114",
+          "rho": "0.8909",
+          "servers_c": "427",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 12,
+        "hospitals_lt75": 4,
+        "period": "2026-01",
+        "regional_occupancy_pct": "89.09",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.53",
+            "spare_bed_days": "215",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "42.20"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "98.20",
+            "spare_bed_days": "278",
+            "to_hospital": "Hospital Clínico San Borja Arriarán",
+            "to_occ_pct": "62.63"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "96.85",
+            "spare_bed_days": "54",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "63.51"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "11656",
+        "dias_camas_ocupadas": "10224",
+        "erlang_c": {
+          "effective_ward_los_days": "8.58",
+          "p_wait": "0.0052",
+          "rho": "0.8771",
+          "servers_c": "416",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 12,
+        "hospitals_lt75": 4,
+        "period": "2026-02",
+        "regional_occupancy_pct": "87.71",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.79",
+            "spare_bed_days": "77",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "22.22"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "96.65",
+            "spare_bed_days": "211",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "37.20"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "94.96",
+            "spare_bed_days": "90",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "59.82"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13083",
+        "dias_camas_ocupadas": "11789",
+        "erlang_c": {
+          "effective_ward_los_days": "8.91",
+          "p_wait": "0.0214",
+          "rho": "0.9011",
+          "servers_c": "422",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 12,
+        "hospitals_lt75": 3,
+        "period": "2026-03",
+        "regional_occupancy_pct": "90.11",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.72",
+            "spare_bed_days": "202",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "45.70"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "99.15",
+            "spare_bed_days": "63",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "55.63"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "96.77",
+            "spare_bed_days": "102",
+            "to_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "to_occ_pct": "58.87"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12708",
+        "dias_camas_ocupadas": "11441",
+        "erlang_c": {
+          "effective_ward_los_days": "8.53",
+          "p_wait": "0.0202",
+          "rho": "0.9003",
+          "servers_c": "424",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 3,
+        "period": "2026-04",
+        "regional_occupancy_pct": "90.03",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.61",
+            "spare_bed_days": "145",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "59.72"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario San José (Santiago, Independencia)",
+            "from_occ_pct": "98.63",
+            "spare_bed_days": "50",
+            "to_hospital": "Hospital San José (Melipilla)",
+            "to_occ_pct": "63.50"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "97.35",
+            "spare_bed_days": "218",
+            "to_hospital": "Hospital Clínico San Borja Arriarán",
+            "to_occ_pct": "69.72"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13138",
+        "dias_camas_ocupadas": "11979",
+        "erlang_c": {
+          "effective_ward_los_days": "8.89",
+          "p_wait": "0.0378",
+          "rho": "0.9118",
+          "servers_c": "424",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 16,
+        "hospitals_lt75": 1,
+        "period": "2026-05",
+        "regional_occupancy_pct": "91.18",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.62",
+            "spare_bed_days": "171",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "54.03"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12590",
+        "dias_camas_ocupadas": "11615",
+        "erlang_c": {
+          "effective_ward_los_days": "8.17",
+          "p_wait": "0.0657",
+          "rho": "0.9226",
+          "servers_c": "420",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 2,
+        "period": "2026-06",
+        "regional_occupancy_pct": "92.26",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+            "from_occ_pct": "99.80",
+            "spare_bed_days": "109",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "69.72"
+          },
+          {
+            "from_hospital": "Hospital El Pino (Santiago, San Bernardo)",
+            "from_occ_pct": "99.17",
+            "spare_bed_days": "190",
+            "to_hospital": "Hospital Clínico San Borja Arriarán",
+            "to_occ_pct": "73.61"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "13098",
+        "dias_camas_ocupadas": "12155",
+        "erlang_c": {
+          "effective_ward_los_days": "9.20",
+          "p_wait": "0.0836",
+          "rho": "0.9280",
+          "servers_c": "423",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 13,
+        "hospitals_lt75": 1,
+        "period": "2026-07",
+        "regional_occupancy_pct": "92.80",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "98.99",
+            "spare_bed_days": "107",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "71.24"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12989",
+        "dias_camas_ocupadas": "12077",
+        "erlang_c": {
+          "effective_ward_los_days": "8.58",
+          "p_wait": "0.0919",
+          "rho": "0.9298",
+          "servers_c": "419",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 16,
+        "hospitals_lt75": 1,
+        "period": "2026-08",
+        "regional_occupancy_pct": "92.98",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Parroquial de San Bernardo (D)",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "160",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "56.99"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12449",
+        "dias_camas_ocupadas": "11601",
+        "erlang_c": {
+          "effective_ward_los_days": "8.28",
+          "p_wait": "0.1023",
+          "rho": "0.9319",
+          "servers_c": "415",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 17,
+        "hospitals_lt75": 1,
+        "period": "2026-09",
+        "regional_occupancy_pct": "93.19",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "from_occ_pct": "98.89",
+            "spare_bed_days": "121",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "66.39"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "12964",
+        "dias_camas_ocupadas": "12005",
+        "erlang_c": {
+          "effective_ward_los_days": "8.62",
+          "p_wait": "0.0779",
+          "rho": "0.9260",
+          "servers_c": "418",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 19,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 14,
+        "hospitals_lt75": 1,
+        "period": "2026-10",
+        "regional_occupancy_pct": "92.60",
+        "reporting_hospitals": 19,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "from_occ_pct": "99.82",
+            "spare_bed_days": "167",
+            "to_hospital": "Hospital Metropolitano (Ex Militar)",
+            "to_occ_pct": "55.11"
+          }
+        ]
+      }
+    ],
+    "overflow_gt100_events": [],
+    "periods_count": 22,
+    "quarantined_rows": 1,
+    "raw_rows": 418,
+    "region": "RM_SANTIAGO",
+    "stale_node_alerts": [],
+    "valid_rows": 417
+  },
+  "rm_pediatric_icu_411": {
+    "area_code": "411",
+    "area_label": "Área Cuidados Intensivos Pediátricos",
+    "capacity_drop_alerts": [
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "13.68",
+        "drop_pct": "18.91",
+        "node_id": "109101",
+        "node_label": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+        "period": "2025-12",
+        "prev_baseline": "16.87",
+        "prev_period": "2025-11",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "6.68",
+        "drop_pct": "25.78",
+        "node_id": "110120",
+        "node_label": "Hospital  Félix Bulnes Cerda",
+        "period": "2025-03",
+        "prev_baseline": "9.00",
+        "prev_period": "2025-02",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "6.00",
+        "drop_pct": "33.33",
+        "node_id": "110120",
+        "node_label": "Hospital  Félix Bulnes Cerda",
+        "period": "2025-12",
+        "prev_baseline": "9.00",
+        "prev_period": "2025-11",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "0.10",
+        "drop_pct": "98.48",
+        "node_id": "111100",
+        "node_label": "Hospital Clínico San Borja Arriarán",
+        "period": "2025-12",
+        "prev_baseline": "6.60",
+        "prev_period": "2025-11",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "3.00",
+        "drop_pct": "25.00",
+        "node_id": "111101",
+        "node_label": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+        "period": "2025-04",
+        "prev_baseline": "4.00",
+        "prev_period": "2025-03",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "3.00",
+        "drop_pct": "25.00",
+        "node_id": "111101",
+        "node_label": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+        "period": "2025-11",
+        "prev_baseline": "4.00",
+        "prev_period": "2025-10",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "12.00",
+        "drop_pct": "25.00",
+        "node_id": "113130",
+        "node_label": "Hospital Dr. Exequiel González Cortés (Santiago, San Miguel)",
+        "period": "2025-10",
+        "prev_baseline": "16.00",
+        "prev_period": "2025-09",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "12.00",
+        "drop_pct": "22.08",
+        "node_id": "113130",
+        "node_label": "Hospital Dr. Exequiel González Cortés (Santiago, San Miguel)",
+        "period": "2026-10",
+        "prev_baseline": "15.40",
+        "prev_period": "2026-09",
+        "region": "RM_SANTIAGO"
+      },
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "411",
+        "curr_baseline": "4.68",
+        "drop_pct": "18.89",
+        "node_id": "114103",
+        "node_label": "Hospital Padre Alberto Hurtado (San Ramón)",
+        "period": "2025-08",
+        "prev_baseline": "5.77",
+        "prev_period": "2025-07",
+        "region": "RM_SANTIAGO"
+      }
+    ],
+    "conservation": {
+      "conserved": true,
+      "dias_camas_disponibles_delta": "0",
+      "dias_camas_ocupadas_delta": "0",
+      "row_accounting_delta": "0"
+    },
+    "expected_cohort_size": 11,
+    "hidden_bottleneck_months": [
+      "2025-06",
+      "2025-07",
+      "2025-09"
+    ],
+    "monthly_metrics": [
+      {
+        "dias_camas_disponibles": "2713",
+        "dias_camas_ocupadas": "1623",
+        "erlang_c": {
+          "effective_ward_los_days": "5.34",
+          "p_wait": "0.0000",
+          "rho": "0.5982",
+          "servers_c": "88",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 9,
+        "period": "2025-01",
+        "regional_occupancy_pct": "59.82",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2465",
+        "dias_camas_ocupadas": "1484",
+        "erlang_c": {
+          "effective_ward_los_days": "5.19",
+          "p_wait": "0.0000",
+          "rho": "0.6020",
+          "servers_c": "88",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 9,
+        "period": "2025-02",
+        "regional_occupancy_pct": "60.20",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2679",
+        "dias_camas_ocupadas": "1721",
+        "erlang_c": {
+          "effective_ward_los_days": "4.85",
+          "p_wait": "0.0001",
+          "rho": "0.6424",
+          "servers_c": "86",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 8,
+        "period": "2025-03",
+        "regional_occupancy_pct": "64.24",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "87.17",
+            "spare_bed_days": "167",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "9.24"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2629",
+        "dias_camas_ocupadas": "1716",
+        "erlang_c": {
+          "effective_ward_los_days": "6.40",
+          "p_wait": "0.0001",
+          "rho": "0.6527",
+          "servers_c": "88",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 7,
+        "period": "2025-04",
+        "regional_occupancy_pct": "65.27",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "90.60",
+            "spare_bed_days": "166",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "7.26"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2736",
+        "dias_camas_ocupadas": "1782",
+        "erlang_c": {
+          "effective_ward_los_days": "6.36",
+          "p_wait": "0.0001",
+          "rho": "0.6513",
+          "servers_c": "88",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 9,
+        "period": "2025-05",
+        "regional_occupancy_pct": "65.13",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "88.56",
+            "spare_bed_days": "148",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "13.95"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2796",
+        "dias_camas_ocupadas": "2208",
+        "erlang_c": {
+          "effective_ward_los_days": "6.24",
+          "p_wait": "0.0178",
+          "rho": "0.7897",
+          "servers_c": "93",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": true,
+        "hospitals_ge85": 4,
+        "hospitals_lt75": 4,
+        "period": "2025-06",
+        "regional_occupancy_pct": "78.97",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "87.15",
+            "spare_bed_days": "129",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "27.93"
+          },
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "86.48",
+            "spare_bed_days": "54",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "70.00"
+          },
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "85.93",
+            "spare_bed_days": "56",
+            "to_hospital": "Hospital Clínico San Borja Arriarán",
+            "to_occ_pct": "73.33"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2982",
+        "dias_camas_ocupadas": "2374",
+        "erlang_c": {
+          "effective_ward_los_days": "5.99",
+          "p_wait": "0.0196",
+          "rho": "0.7961",
+          "servers_c": "96",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": true,
+        "hospitals_ge85": 3,
+        "hospitals_lt75": 2,
+        "period": "2025-07",
+        "regional_occupancy_pct": "79.61",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "125",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "30.17"
+          },
+          {
+            "from_hospital": "Instituto de Neurocirugía Dr. Alfonso Asenjo",
+            "from_occ_pct": "89.25",
+            "spare_bed_days": "77",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "58.60"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2964",
+        "dias_camas_ocupadas": "2515",
+        "erlang_c": {
+          "effective_ward_los_days": "6.40",
+          "p_wait": "0.0775",
+          "rho": "0.8485",
+          "servers_c": "96",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 7,
+        "hospitals_lt75": 3,
+        "period": "2025-08",
+        "regional_occupancy_pct": "84.85",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "82",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "43.45"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "92.63",
+            "spare_bed_days": "55",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "70.43"
+          },
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "91.05",
+            "spare_bed_days": "47",
+            "to_hospital": "Instituto de Neurocirugía Dr. Alfonso Asenjo",
+            "to_occ_pct": "74.73"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2883",
+        "dias_camas_ocupadas": "2276",
+        "erlang_c": {
+          "effective_ward_los_days": "6.36",
+          "p_wait": "0.0161",
+          "rho": "0.7895",
+          "servers_c": "96",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": true,
+        "hospitals_ge85": 4,
+        "hospitals_lt75": 6,
+        "period": "2025-09",
+        "regional_occupancy_pct": "78.95",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "102",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "32.45"
+          },
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "96.51",
+            "spare_bed_days": "71",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "60.56"
+          },
+          {
+            "from_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "from_occ_pct": "90.00",
+            "spare_bed_days": "67",
+            "to_hospital": "Instituto de Neurocirugía Dr. Alfonso Asenjo",
+            "to_occ_pct": "62.57"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2924",
+        "dias_camas_ocupadas": "2145",
+        "erlang_c": {
+          "effective_ward_los_days": "5.51",
+          "p_wait": "0.0026",
+          "rho": "0.7336",
+          "servers_c": "94",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 7,
+        "period": "2025-10",
+        "regional_occupancy_pct": "73.36",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2749",
+        "dias_camas_ocupadas": "2035",
+        "erlang_c": {
+          "effective_ward_los_days": "6.02",
+          "p_wait": "0.0037",
+          "rho": "0.7403",
+          "servers_c": "92",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 6,
+        "period": "2025-11",
+        "regional_occupancy_pct": "74.03",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "86.44",
+            "spare_bed_days": "132",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "8.97"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2499",
+        "dias_camas_ocupadas": "1622",
+        "erlang_c": {
+          "effective_ward_los_days": "6.17",
+          "p_wait": "0.0002",
+          "rho": "0.6491",
+          "servers_c": "81",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 7,
+        "period": "2025-12",
+        "regional_occupancy_pct": "64.91",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "162",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "8.99"
+          },
+          {
+            "from_hospital": "Hospital Clínico San Borja Arriarán",
+            "from_occ_pct": "100.00",
+            "spare_bed_days": "194",
+            "to_hospital": "Hospital Dr. Exequiel González Cortés (Santiago, San Miguel)",
+            "to_occ_pct": "47.85"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2766",
+        "dias_camas_ocupadas": "1714",
+        "erlang_c": {
+          "effective_ward_los_days": "6.72",
+          "p_wait": "0.0000",
+          "rho": "0.6197",
+          "servers_c": "89",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 10,
+        "period": "2026-01",
+        "regional_occupancy_pct": "61.97",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2487",
+        "dias_camas_ocupadas": "1354",
+        "erlang_c": {
+          "effective_ward_los_days": "5.23",
+          "p_wait": "0.0000",
+          "rho": "0.5444",
+          "servers_c": "89",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 9,
+        "period": "2026-02",
+        "regional_occupancy_pct": "54.44",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2801",
+        "dias_camas_ocupadas": "1758",
+        "erlang_c": {
+          "effective_ward_los_days": "5.55",
+          "p_wait": "0.0000",
+          "rho": "0.6276",
+          "servers_c": "90",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 7,
+        "period": "2026-03",
+        "regional_occupancy_pct": "62.76",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2781",
+        "dias_camas_ocupadas": "1856",
+        "erlang_c": {
+          "effective_ward_los_days": "6.47",
+          "p_wait": "0.0002",
+          "rho": "0.6674",
+          "servers_c": "93",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 8,
+        "period": "2026-04",
+        "regional_occupancy_pct": "66.74",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "88.22",
+            "spare_bed_days": "106",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "41.11"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2881",
+        "dias_camas_ocupadas": "1871",
+        "erlang_c": {
+          "effective_ward_los_days": "6.26",
+          "p_wait": "0.0001",
+          "rho": "0.6494",
+          "servers_c": "93",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 10,
+        "period": "2026-05",
+        "regional_occupancy_pct": "64.94",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2799",
+        "dias_camas_ocupadas": "1786",
+        "erlang_c": {
+          "effective_ward_los_days": "6.03",
+          "p_wait": "0.0000",
+          "rho": "0.6381",
+          "servers_c": "93",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 0,
+        "hospitals_lt75": 10,
+        "period": "2026-06",
+        "regional_occupancy_pct": "63.81",
+        "reporting_hospitals": 11,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "2880",
+        "dias_camas_ocupadas": "2188",
+        "erlang_c": {
+          "effective_ward_los_days": "6.36",
+          "p_wait": "0.0069",
+          "rho": "0.7597",
+          "servers_c": "93",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 5,
+        "period": "2026-07",
+        "regional_occupancy_pct": "75.97",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "87.03",
+            "spare_bed_days": "87",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "51.93"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "86.17",
+            "spare_bed_days": "65",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "65.05"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "3038",
+        "dias_camas_ocupadas": "2601",
+        "erlang_c": {
+          "effective_ward_los_days": "5.92",
+          "p_wait": "0.0893",
+          "rho": "0.8562",
+          "servers_c": "98",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 6,
+        "hospitals_lt75": 3,
+        "period": "2026-08",
+        "regional_occupancy_pct": "85.62",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "98.21",
+            "spare_bed_days": "62",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "66.12"
+          },
+          {
+            "from_hospital": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+            "from_occ_pct": "96.55",
+            "spare_bed_days": "59",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "68.28"
+          },
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "91.65",
+            "spare_bed_days": "55",
+            "to_hospital": "Instituto de Neurocirugía Dr. Alfonso Asenjo",
+            "to_occ_pct": "70.11"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2912",
+        "dias_camas_ocupadas": "2471",
+        "erlang_c": {
+          "effective_ward_los_days": "6.35",
+          "p_wait": "0.0762",
+          "rho": "0.8486",
+          "servers_c": "97",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 5,
+        "hospitals_lt75": 3,
+        "period": "2026-09",
+        "regional_occupancy_pct": "84.86",
+        "reporting_hospitals": 11,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+            "from_occ_pct": "96.66",
+            "spare_bed_days": "93",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "48.90"
+          },
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "95.03",
+            "spare_bed_days": "55",
+            "to_hospital": "Instituto de Neurocirugía Dr. Alfonso Asenjo",
+            "to_occ_pct": "69.44"
+          },
+          {
+            "from_hospital": "Hospital  Félix Bulnes Cerda",
+            "from_occ_pct": "94.81",
+            "spare_bed_days": "24",
+            "to_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+            "to_occ_pct": "73.33"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "2385",
+        "dias_camas_ocupadas": "1661",
+        "erlang_c": {
+          "effective_ward_los_days": "6.59",
+          "p_wait": "0.0017",
+          "rho": "0.6964",
+          "servers_c": "77",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 11,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 8,
+        "period": "2026-10",
+        "regional_occupancy_pct": "69.64",
+        "reporting_hospitals": 10,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital San Juan de Dios (Santiago, Santiago)",
+            "from_occ_pct": "88.08",
+            "spare_bed_days": "114",
+            "to_hospital": "Hospital Padre Alberto Hurtado (San Ramón)",
+            "to_occ_pct": "38.04"
+          },
+          {
+            "from_hospital": "Hospital de Niños Dr. Luis Calvo Mackenna",
+            "from_occ_pct": "86.58",
+            "spare_bed_days": "95",
+            "to_hospital": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+            "to_occ_pct": "48.92"
+          }
+        ]
+      }
+    ],
+    "overflow_gt100_events": [],
+    "periods_count": 22,
+    "quarantined_rows": 0,
+    "raw_rows": 241,
+    "region": "RM_SANTIAGO",
+    "stale_node_alerts": [
+      {
+        "alert": "STALE_NODE",
+        "area_code": "411",
+        "node_id": "109101",
+        "node_label": "Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",
+        "period": "2026-10",
+        "region": "RM_SANTIAGO"
+      }
+    ],
+    "valid_rows": 241
+  },
+  "safe_staging_drafts_count": 1,
+  "schema": "valar-bed-network-audit/1",
+  "valparaiso_adult_icu_405": {
+    "area_code": "405",
+    "area_label": "Área Cuidados Intensivos Adultos",
+    "capacity_drop_alerts": [
+      {
+        "alert": "ANOMALY_DROP",
+        "area_code": "405",
+        "curr_baseline": "14.65",
+        "drop_pct": "18.61",
+        "node_id": "106100",
+        "node_label": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-05",
+        "prev_baseline": "18.00",
+        "prev_period": "2025-04",
+        "region": "VALPARAISO_SA"
+      }
+    ],
+    "conservation": {
+      "conserved": true,
+      "dias_camas_disponibles_delta": "0",
+      "dias_camas_ocupadas_delta": "0",
+      "row_accounting_delta": "0"
+    },
+    "expected_cohort_size": 3,
+    "hidden_bottleneck_months": [],
+    "monthly_metrics": [
+      {
+        "dias_camas_disponibles": "669",
+        "dias_camas_ocupadas": "601",
+        "erlang_c": {
+          "effective_ward_los_days": "9.11",
+          "p_wait": "0.5265",
+          "rho": "0.8984",
+          "servers_c": "22",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-01",
+        "regional_occupancy_pct": "89.84",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "673",
+        "dias_camas_ocupadas": "532",
+        "erlang_c": {
+          "effective_ward_los_days": "7.09",
+          "p_wait": "0.1977",
+          "rho": "0.7905",
+          "servers_c": "24",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 1,
+        "period": "2025-02",
+        "regional_occupancy_pct": "79.05",
+        "reporting_hospitals": 2,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+            "from_occ_pct": "93.49",
+            "spare_bed_days": "130",
+            "to_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "to_occ_pct": "74.21"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "744",
+        "dias_camas_ocupadas": "589",
+        "erlang_c": {
+          "effective_ward_los_days": "8.30",
+          "p_wait": "0.2001",
+          "rho": "0.7917",
+          "servers_c": "24",
+          "stress_tier": "OPERATIONAL"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 1,
+        "period": "2025-03",
+        "regional_occupancy_pct": "79.17",
+        "reporting_hospitals": 2,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+            "from_occ_pct": "94.62",
+            "spare_bed_days": "145",
+            "to_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "to_occ_pct": "74.01"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "720",
+        "dias_camas_ocupadas": "660",
+        "erlang_c": {
+          "effective_ward_los_days": "8.05",
+          "p_wait": "0.5831",
+          "rho": "0.9167",
+          "servers_c": "24",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-04",
+        "regional_occupancy_pct": "91.67",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "646",
+        "dias_camas_ocupadas": "680",
+        "erlang_c": {
+          "effective_ward_los_days": "9.32",
+          "p_wait": "1.0000",
+          "rho": "1.0526",
+          "servers_c": "21",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-05",
+        "regional_occupancy_pct": "105.26",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "602",
+        "dias_camas_ocupadas": "638",
+        "erlang_c": {
+          "effective_ward_los_days": "8.86",
+          "p_wait": "1.0000",
+          "rho": "1.0598",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-06",
+        "regional_occupancy_pct": "105.98",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "624",
+        "dias_camas_ocupadas": "658",
+        "erlang_c": {
+          "effective_ward_los_days": "8.23",
+          "p_wait": "1.0000",
+          "rho": "1.0545",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-07",
+        "regional_occupancy_pct": "105.45",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "619",
+        "dias_camas_ocupadas": "643",
+        "erlang_c": {
+          "effective_ward_los_days": "11.28",
+          "p_wait": "1.0000",
+          "rho": "1.0388",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-08",
+        "regional_occupancy_pct": "103.88",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "600",
+        "dias_camas_ocupadas": "627",
+        "erlang_c": {
+          "effective_ward_los_days": "8.96",
+          "p_wait": "1.0000",
+          "rho": "1.0450",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-09",
+        "regional_occupancy_pct": "104.50",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "622",
+        "dias_camas_ocupadas": "635",
+        "erlang_c": {
+          "effective_ward_los_days": "9.62",
+          "p_wait": "1.0000",
+          "rho": "1.0209",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-10",
+        "regional_occupancy_pct": "102.09",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "606",
+        "dias_camas_ocupadas": "639",
+        "erlang_c": {
+          "effective_ward_los_days": "10.31",
+          "p_wait": "1.0000",
+          "rho": "1.0545",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-11",
+        "regional_occupancy_pct": "105.45",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "621",
+        "dias_camas_ocupadas": "653",
+        "erlang_c": {
+          "effective_ward_los_days": "8.59",
+          "p_wait": "1.0000",
+          "rho": "1.0515",
+          "servers_c": "20",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2025-12",
+        "regional_occupancy_pct": "105.15",
+        "reporting_hospitals": 2,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "805",
+        "dias_camas_ocupadas": "715",
+        "erlang_c": {
+          "effective_ward_los_days": "8.94",
+          "p_wait": "0.4550",
+          "rho": "0.8882",
+          "servers_c": "26",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 1,
+        "hospitals_lt75": 1,
+        "period": "2026-01",
+        "regional_occupancy_pct": "88.82",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "108.53",
+            "spare_bed_days": "99",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "46.77"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "731",
+        "dias_camas_ocupadas": "656",
+        "erlang_c": {
+          "effective_ward_los_days": "8.00",
+          "p_wait": "0.4900",
+          "rho": "0.8974",
+          "servers_c": "26",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-02",
+        "regional_occupancy_pct": "89.74",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "109.44",
+            "spare_bed_days": "107",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "36.31"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "806",
+        "dias_camas_ocupadas": "725",
+        "erlang_c": {
+          "effective_ward_los_days": "9.29",
+          "p_wait": "0.4982",
+          "rho": "0.8995",
+          "servers_c": "26",
+          "stress_tier": "BOARDING_STRESS_GE85"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-03",
+        "regional_occupancy_pct": "89.95",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "106.45",
+            "spare_bed_days": "101",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "45.70"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "802",
+        "dias_camas_ocupadas": "743",
+        "erlang_c": {
+          "effective_ward_los_days": "11.26",
+          "p_wait": "0.6053",
+          "rho": "0.9264",
+          "servers_c": "27",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-04",
+        "regional_occupancy_pct": "92.64",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "108.98",
+            "spare_bed_days": "94",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "47.78"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "808",
+        "dias_camas_ocupadas": "777",
+        "erlang_c": {
+          "effective_ward_los_days": "9.14",
+          "p_wait": "0.7829",
+          "rho": "0.9616",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-05",
+        "regional_occupancy_pct": "96.16",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "108.94",
+            "spare_bed_days": "68",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "63.44"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "781",
+        "dias_camas_ocupadas": "737",
+        "erlang_c": {
+          "effective_ward_los_days": "9.21",
+          "p_wait": "0.6922",
+          "rho": "0.9437",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-06",
+        "regional_occupancy_pct": "94.37",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "108.10",
+            "spare_bed_days": "74",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "58.89"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "806",
+        "dias_camas_ocupadas": "778",
+        "erlang_c": {
+          "effective_ward_los_days": "9.49",
+          "p_wait": "0.8021",
+          "rho": "0.9653",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-07",
+        "regional_occupancy_pct": "96.53",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "110.37",
+            "spare_bed_days": "63",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "66.13"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "809",
+        "dias_camas_ocupadas": "799",
+        "erlang_c": {
+          "effective_ward_los_days": "7.83",
+          "p_wait": "0.9266",
+          "rho": "0.9876",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 1,
+        "period": "2026-08",
+        "regional_occupancy_pct": "98.76",
+        "reporting_hospitals": 3,
+        "transfer_candidates": [
+          {
+            "from_hospital": "Hospital Carlos Van Buren (Valparaíso)",
+            "from_occ_pct": "108.99",
+            "spare_bed_days": "47",
+            "to_hospital": "Hospital Claudio Vicuña ( San Antonio)",
+            "to_occ_pct": "74.73"
+          }
+        ]
+      },
+      {
+        "dias_camas_disponibles": "781",
+        "dias_camas_ocupadas": "766",
+        "erlang_c": {
+          "effective_ward_los_days": "8.15",
+          "p_wait": "0.8873",
+          "rho": "0.9808",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2026-09",
+        "regional_occupancy_pct": "98.08",
+        "reporting_hospitals": 3,
+        "transfer_candidates": []
+      },
+      {
+        "dias_camas_disponibles": "809",
+        "dias_camas_ocupadas": "790",
+        "erlang_c": {
+          "effective_ward_los_days": "8.68",
+          "p_wait": "0.8633",
+          "rho": "0.9765",
+          "servers_c": "26",
+          "stress_tier": "SATURATION_COLLAPSE_GE92"
+        },
+        "expected_cohort_hospitals": 3,
+        "hidden_regional_bottleneck": false,
+        "hospitals_ge85": 2,
+        "hospitals_lt75": 0,
+        "period": "2026-10",
+        "regional_occupancy_pct": "97.65",
+        "reporting_hospitals": 3,
+        "transfer_candidates": []
+      }
+    ],
+    "overflow_gt100_events": [
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-05"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-06"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-07"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-08"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-09"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-10"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-11"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2025-12"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-01"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-02"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-03"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-04"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-05"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-06"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-07"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-08"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-09"
+      },
+      {
+        "alert": "SURGE_OVERFLOW_GT100PCT",
+        "hospital_id": "106100",
+        "hospital_name": "Hospital Carlos Van Buren (Valparaíso)",
+        "period": "2026-10"
+      }
+    ],
+    "periods_count": 22,
+    "quarantined_rows": 0,
+    "raw_rows": 54,
+    "region": "VALPARAISO_SA",
+    "stale_node_alerts": [
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-01",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-02",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-03",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-04",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-05",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-06",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-07",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-08",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-09",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-10",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-11",
+        "region": "VALPARAISO_SA"
+      },
+      {
+        "alert": "STALE_NODE",
+        "area_code": "405",
+        "node_id": "106103",
+        "node_label": "Hospital Claudio Vicuña ( San Antonio)",
+        "period": "2025-12",
+        "region": "VALPARAISO_SA"
+      }
+    ],
+    "valid_rows": 54
+  }
+}

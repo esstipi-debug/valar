@@ -1,0 +1,28 @@
+{
+  "canonical_sha256": "e2996ba04397957322143592fc24d133c31a5df98dee4f5bacce09d996dead21",
+  "drafts": [
+    {
+      "action_payload": {
+        "from_hospital": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+        "from_occ_pct": "99.82",
+        "period": "2026-10",
+        "spare_bed_days": "167",
+        "to_hospital": "Hospital Metropolitano (Ex Militar)",
+        "to_occ_pct": "55.11"
+      },
+      "canonical_sha256": "080c16566d1cb6ce2bc2202800b34e1226810b1bb4b348c5f71560cb8c15042c",
+      "created_at_utc": "2026-12-07T22:54:04Z",
+      "draft_type": "REGIONAL_ICU_TRANSFER_CANDIDATE",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "RM_SANTIAGO/405",
+      "summary": "Descomprimir Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada (99.82%) hacia Hospital Metropolitano (Ex Militar) (55.11%).",
+      "ttl_seconds": 900
+    }
+  ],
+  "drafts_count": 1,
+  "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+  "schema": "valar-bed-safe-staging-bundle/1"
+}

@@ -1,0 +1,6 @@
+﻿org_id;tipo_hallazgo;prioridad;ambito;identificador;monto_recuperable_clp;accion_sugerida;responsable_sugerido;estado
+;UNBILLED_OR_CONSUMPTION;P1_CRITICA;PAB_01/PROTESIS_RODILLA_TI;CASE_3W_03;1850000;Regularizar cargo a cuenta en caso CASE_3W_03 (1 usados en pabellon vs 0 cargados).;Facturacion Clinica / Pabellon;PENDIENTE
+;UNBILLED_OR_CONSUMPTION;P1_CRITICA;PAB_03/GRAPADORA_LINEAL_60MM;CASE_3W_04;480000;Regularizar cargo a cuenta en caso CASE_3W_04 (3 usados en pabellon vs 1 cargados).;Facturacion Clinica / Pabellon;PENDIENTE
+;PHANTOM_VENDOR_INVOICE;P1_CRITICA;PAB_02/MALLA_TITANIO_15X15;CASE_3W_06/FAC-CONS-1006B;420000;Objetar cobro proveedor sin respaldo de uso en pabellon para CASE_3W_06/FAC-CONS-1006B.;Abastecimiento / Finanzas;PENDIENTE
+;CONSIGNMENT_INVOICE_OVERCHARGE;P2_ALTA;PAB_HEMO/STENT_CORONARIO_LIB;CASE_3W_05/FAC-CONS-1005;220000;Solicitar nota de credito por sobreprecio en consignacion CASE_3W_05/FAC-CONS-1005 (960000.00 vs convenio 850000.00 CLP).;Abastecimiento / Finanzas;PENDIENTE
+;UNLOGGED_BILL_OR_GAP;P3_REVISION;PAB_03/SUTURA_MECANICA_CIRC;CASE_3W_07;0;Auditar registro de pabellon vs cargo en cuenta en CASE_3W_07 (cargado 2 > usado 1, brecha 1 u).;Enfermeria Pabellon / Control Gestion;PENDIENTE

@@ -1,0 +1,104 @@
+{
+  "canonical_sha256": "c3d2322fad4b8f501d4aa4f7966e16180865d7958356ff646315d7c143da431c",
+  "drafts": [
+    {
+      "action_payload": {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_3W_03",
+        "pabellon": "PAB_01",
+        "qty_billed_account": "0",
+        "qty_used_or": "1",
+        "sku": "PROTESIS_RODILLA_TI",
+        "unbilled_leakage_clp": "1850000"
+      },
+      "canonical_sha256": "bd0a115a420b8d4a0d3fdd35ed865a6f2a936e4c43b5e7831cc810decbe8e94d",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-001-59f5a1a2",
+      "draft_type": "OR_UNBILLED_OR_CONSUMPTION",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_01/PROTESIS_RODILLA_TI",
+      "summary": "Conciliacion pabellon caso CASE_3W_03: UNBILLED_OR_CONSUMPTION.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_3W_04",
+        "pabellon": "PAB_03",
+        "qty_billed_account": "1",
+        "qty_used_or": "3",
+        "sku": "GRAPADORA_LINEAL_60MM",
+        "unbilled_leakage_clp": "480000"
+      },
+      "canonical_sha256": "30af2c08d7425edd2555bba3b04f86b13de714aa70fab2ef17a98915de54c55e",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-002-5cc60f3a",
+      "draft_type": "OR_UNBILLED_OR_CONSUMPTION",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_03/GRAPADORA_LINEAL_60MM",
+      "summary": "Conciliacion pabellon caso CASE_3W_04: UNBILLED_OR_CONSUMPTION.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "CONSIGNMENT_INVOICE_OVERCHARGE",
+        "case_id_anon": "CASE_3W_05",
+        "contract_unit_price_clp": "850000.00",
+        "invoice_id": "FAC-CONS-1005",
+        "invoiced_unit_price_clp": "960000.00",
+        "overcharge_clp": "220000",
+        "pabellon": "PAB_HEMO",
+        "qty_allocated_used": "2",
+        "sku": "STENT_CORONARIO_LIB"
+      },
+      "canonical_sha256": "add63d6f824cdf98c647c7b65f76bc48d969e3ba4df5ab2e150d37393dbc7195",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-003-ae3786f2",
+      "draft_type": "OR_CONSIGNMENT_INVOICE_OVERCHARGE",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_HEMO/STENT_CORONARIO_LIB",
+      "summary": "Conciliacion pabellon caso CASE_3W_05: CONSIGNMENT_INVOICE_OVERCHARGE.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "PHANTOM_VENDOR_INVOICE",
+        "case_id_anon": "CASE_3W_06",
+        "invoice_id": "FAC-CONS-1006B",
+        "pabellon": "PAB_02",
+        "phantom_billed_clp": "420000",
+        "phantom_qty": "1",
+        "qty_invoiced_vendor": "1",
+        "qty_used_or": "1",
+        "sku": "MALLA_TITANIO_15X15"
+      },
+      "canonical_sha256": "f73749bf9b3cf0a4dcd6e01a7cca1d4ced17c1b084813ff3739d754e50335fb4",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-004-5fcebd3b",
+      "draft_type": "OR_PHANTOM_VENDOR_INVOICE",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_02/MALLA_TITANIO_15X15",
+      "summary": "Conciliacion pabellon caso CASE_3W_06: PHANTOM_VENDOR_INVOICE.",
+      "ttl_seconds": 900
+    }
+  ],
+  "drafts_count": 4,
+  "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+  "schema": "valar-consignment-safe-staging-bundle/1"
+}

@@ -1,0 +1,302 @@
+{
+  "core_hashes_verified": {
+    "envelope.py": "95309a12524bb9abecb592c5368f1be9e2126f0ec314f958b9b189e57fab3532",
+    "guards.py": "f2cd3700e61a497304c7dbb5c49cec40d3581d2a2a54f4c1d6dc605698fc81eb"
+  },
+  "module_a1_intra_hospital_flow": {
+    "canonical_sha256": "b00a16cf6b37449d60eebbbe0e7460865eafb542ef942aa68909a44baf47da42",
+    "conservation": {
+      "bed_days_delta": "0",
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "saturated_days_delta": "0"
+    },
+    "exit_block_coupling": {
+      "p_uci_ge85_given_uti_ge85_counts": "146/190",
+      "p_uci_ge85_given_uti_ge85_pct": "76.84",
+      "p_uci_ge85_given_uti_lt85_counts": "15/40",
+      "p_uci_ge85_given_uti_lt85_pct": "37.50",
+      "p_uti_ge85_given_medios_ge85_counts": "180/202",
+      "p_uti_ge85_given_medios_ge85_pct": "89.11",
+      "p_uti_ge85_given_medios_lt85_counts": "19/58",
+      "p_uti_ge85_given_medios_lt85_pct": "32.76"
+    },
+    "latest_month_rm_dual_lock": {
+      "dual_lock_hospitals_count": 13,
+      "hospitals": [
+        {
+          "hospital_id": "109100",
+          "hospital_name": "Complejo Hospitalario San José (Santiago, Independencia)",
+          "uci_405_pct": "98.39",
+          "uti_406_pct": "96.06"
+        },
+        {
+          "hospital_id": "110100",
+          "hospital_name": "Hospital San Juan de Dios (Santiago, Santiago)",
+          "uci_405_pct": "95.67",
+          "uti_406_pct": "96.73"
+        },
+        {
+          "hospital_id": "110120",
+          "hospital_name": "Hospital  Félix Bulnes Cerda",
+          "uci_405_pct": "92.11",
+          "uti_406_pct": "96.06"
+        },
+        {
+          "hospital_id": "111101",
+          "hospital_name": "Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada",
+          "uci_405_pct": "99.82",
+          "uti_406_pct": "98.39"
+        },
+        {
+          "hospital_id": "111195",
+          "hospital_name": "Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río",
+          "uci_405_pct": "99.43",
+          "uti_406_pct": "98.30"
+        },
+        {
+          "hospital_id": "112100",
+          "hospital_name": "Hospital Del Salvador de Santiago",
+          "uci_405_pct": "91.37",
+          "uti_406_pct": "95.16"
+        },
+        {
+          "hospital_id": "112103",
+          "hospital_name": "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica",
+          "uci_405_pct": "87.09",
+          "uti_406_pct": "88.10"
+        },
+        {
+          "hospital_id": "113100",
+          "hospital_name": "Hospital Barros Luco Trudeau (Santiago, San Miguel)",
+          "uci_405_pct": "91.83",
+          "uti_406_pct": "92.79"
+        },
+        {
+          "hospital_id": "113180",
+          "hospital_name": "Hospital El Pino (Santiago, San Bernardo)",
+          "uci_405_pct": "97.72",
+          "uti_406_pct": "98.96"
+        },
+        {
+          "hospital_id": "113190",
+          "hospital_name": "Hospital Parroquial de San Bernardo (D)",
+          "uci_405_pct": "91.53",
+          "uti_406_pct": "100.00"
+        },
+        {
+          "hospital_id": "114101",
+          "hospital_name": "Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",
+          "uci_405_pct": "95.90",
+          "uti_406_pct": "99.02"
+        },
+        {
+          "hospital_id": "114103",
+          "hospital_name": "Hospital Padre Alberto Hurtado (San Ramón)",
+          "uci_405_pct": "96.24",
+          "uti_406_pct": "97.50"
+        },
+        {
+          "hospital_id": "114105",
+          "hospital_name": "Hospital Clínico Metropolitano La Florida Dra. Eloísa Díaz Insunza",
+          "uci_405_pct": "94.22",
+          "uti_406_pct": "95.91"
+        }
+      ],
+      "period": "2026-10"
+    },
+    "quarantined_rows": 36,
+    "raw_rows": 3040,
+    "schema": "valar-module-a1-intra-hospital/1",
+    "source_csv": "deis_rem20_chile_2025_2026.csv",
+    "top10_hospitals_saturated_share_pct": "61.52",
+    "top6_wards_saturated_share_pct": "83.68",
+    "top_saturated_wards": [
+      {
+        "cumulative_saturated_pct": "29.15",
+        "occupancy_pct": "93.44",
+        "rank": 1,
+        "saturated_bed_days": "579190",
+        "share_of_saturated_pct": "29.15",
+        "total_bed_days": "666073",
+        "ward_code": "404",
+        "ward_name": "Área Médico-Quirúrgico Cuidados Medios"
+      },
+      {
+        "cumulative_saturated_pct": "46.80",
+        "occupancy_pct": "94.11",
+        "rank": 2,
+        "saturated_bed_days": "350735",
+        "share_of_saturated_pct": "17.65",
+        "total_bed_days": "387227",
+        "ward_code": "402",
+        "ward_name": "Área Médica Adulto Cuidados Medios"
+      },
+      {
+        "cumulative_saturated_pct": "59.24",
+        "occupancy_pct": "86.10",
+        "rank": 3,
+        "saturated_bed_days": "247343",
+        "share_of_saturated_pct": "12.45",
+        "total_bed_days": "341242",
+        "ward_code": "403",
+        "ward_name": "Área Médico-Quirúrgico Cuidados Básicos"
+      },
+      {
+        "cumulative_saturated_pct": "71.14",
+        "occupancy_pct": "93.14",
+        "rank": 4,
+        "saturated_bed_days": "236490",
+        "share_of_saturated_pct": "11.90",
+        "total_bed_days": "272866",
+        "ward_code": "406",
+        "ward_name": "Área Cuidados Intermedios Adultos"
+      },
+      {
+        "cumulative_saturated_pct": "77.95",
+        "occupancy_pct": "95.24",
+        "rank": 5,
+        "saturated_bed_days": "135303",
+        "share_of_saturated_pct": "6.81",
+        "total_bed_days": "138600",
+        "ward_code": "418",
+        "ward_name": "Área Psiquiatría Adulto Corta estadía"
+      },
+      {
+        "cumulative_saturated_pct": "83.68",
+        "occupancy_pct": "90.69",
+        "rank": 6,
+        "saturated_bed_days": "113933",
+        "share_of_saturated_pct": "5.73",
+        "total_bed_days": "140712",
+        "ward_code": "405",
+        "ward_name": "Área Cuidados Intensivos Adultos"
+      },
+      {
+        "cumulative_saturated_pct": "88.41",
+        "occupancy_pct": "84.99",
+        "rank": 7,
+        "saturated_bed_days": "93940",
+        "share_of_saturated_pct": "4.73",
+        "total_bed_days": "144654",
+        "ward_code": "401",
+        "ward_name": "Área Médica Adulto Cuidados Básicos"
+      },
+      {
+        "cumulative_saturated_pct": "90.02",
+        "occupancy_pct": "79.66",
+        "rank": 8,
+        "saturated_bed_days": "31967",
+        "share_of_saturated_pct": "1.61",
+        "total_bed_days": "75425",
+        "ward_code": "415",
+        "ward_name": "Área Neonatología Cuidados Intermedios"
+      }
+    ],
+    "total_bed_days": "2919117",
+    "total_saturated_bed_days": "1987216",
+    "unique_hospitals": 47,
+    "unique_wards": 28,
+    "valid_rows": 3004,
+    "year": "2026"
+  },
+  "module_b1_procurement_pareto": {
+    "canonical_sha256": "8a669b02c1746e1ce4816defec389b027f296b99358abc3673e902695b8dd378",
+    "clp_valid_rows": 29013,
+    "conservation": {
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "segment_spend_delta": "0.00",
+      "sku_spend_delta": "0.00"
+    },
+    "it_software_lines": 127,
+    "it_software_share_pct": "0.30",
+    "it_software_spend_clp": "114019346",
+    "quarantined_rows": 26,
+    "raw_rows": 29039,
+    "schema": "valar-module-b1-procurement-pareto/1",
+    "sku_pareto": {
+      "top_10pct": "85.02",
+      "top_10pct_count": "218/2187",
+      "top_1pct": "42.27",
+      "top_1pct_count": "21/2187",
+      "top_20pct": "92.74",
+      "top_20pct_count": "437/2187",
+      "top_5pct": "73.59",
+      "top_5pct_count": "109/2187"
+    },
+    "source_csv": "oc_hospitales_corte02_raw.csv",
+    "supplier_pareto": {
+      "top_10pct": "77.42",
+      "top_10pct_count": "112/1125",
+      "top_20pct": "89.85",
+      "top_20pct_count": "225/1125",
+      "top_5pct": "61.51",
+      "top_5pct_count": "56/1125"
+    },
+    "top_segments": [
+      {
+        "label": "Equipamiento y suministros médicos",
+        "lines": 10222,
+        "segment": "42",
+        "share_pct": "31.90",
+        "spend_clp": "12129116404"
+      },
+      {
+        "label": "Equipamiento para laboratorios",
+        "lines": 3717,
+        "segment": "41",
+        "share_pct": "10.81",
+        "spend_clp": "4111827645"
+      },
+      {
+        "label": "Medicamentos y productos farmacéuticos",
+        "lines": 3437,
+        "segment": "51",
+        "share_pct": "9.63",
+        "spend_clp": "3661817032"
+      },
+      {
+        "label": "Salud, servicios sanitarios y alimentación",
+        "lines": 1877,
+        "segment": "85",
+        "share_pct": "8.29",
+        "spend_clp": "3153597940"
+      },
+      {
+        "label": "NA",
+        "lines": 3569,
+        "segment": "NA",
+        "share_pct": "7.86",
+        "spend_clp": "2987934458"
+      },
+      {
+        "label": "Productos de papel",
+        "lines": 328,
+        "segment": "14",
+        "share_pct": "5.41",
+        "spend_clp": "2056789757"
+      },
+      {
+        "label": "Servicios de defensa nacional, orden público y seguridad",
+        "lines": 81,
+        "segment": "92",
+        "share_pct": "4.28",
+        "spend_clp": "1629236510"
+      },
+      {
+        "label": "Servicios de producción y fabricación industrial",
+        "lines": 595,
+        "segment": "73",
+        "share_pct": "3.97",
+        "spend_clp": "1509873654"
+      }
+    ],
+    "total_clp_spend": "38024917595",
+    "unique_onu_skus": 2187,
+    "unique_suppliers": 1125
+  },
+  "schema": "valar-core-modularity-proof/1",
+  "shared_chain_events": 2,
+  "shared_chain_valid": true
+}

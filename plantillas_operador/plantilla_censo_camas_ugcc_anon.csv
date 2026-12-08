@@ -1,0 +1,7 @@
+PERIODO;COD_SSS;GLOSA_SSS;CODIGO_ESTABLECIMIENTO;ESTABLECIMIENTO;COD_AREA_FUNCIONAL;AREA_FUNCIONAL;MES;DIAS_CAMAS_OCUPADAS;DIAS_CAMAS_DISPONIBLES;DIAS_ESTADA;NUMERO_EGRESOS;EGRESOS_FALLECIDOS;TRASLADOS;PROMEDIO_CAMAS_DISPONIBLE;PROMEDIO_DIAS_ESTADA
+2026;10;Servicio Salud Demo;HOSP_ANON_01;Hospital Base Anonimo 01;405;Area Cuidados Intensivos Adultos;9;570;600;540;45;6;10;20.0;12.0
+2026;10;Servicio Salud Demo;HOSP_ANON_02;Hospital Red Anonimo 02;405;Area Cuidados Intensivos Adultos;9;390;540;360;32;3;8;18.0;11.25
+2026;10;Servicio Salud Demo;HOSP_ANON_03;Hospital Periferico Anonimo 03;405;Area Cuidados Intensivos Adultos;9;220;300;205;24;2;11;10.0;8.54
+2026;10;Servicio Salud Demo;HOSP_ANON_01;Hospital Base Anonimo 01;405;Area Cuidados Intensivos Adultos;10;589;620;558;47;5;12;20.0;11.87
+2026;10;Servicio Salud Demo;HOSP_ANON_02;Hospital Red Anonimo 02;405;Area Cuidados Intensivos Adultos;10;403;558;375;34;4;9;18.0;11.03
+2026;10;Servicio Salud Demo;HOSP_ANON_03;Hospital Periferico Anonimo 03;405;Area Cuidados Intensivos Adultos;10;205;248;190;22;2;10;8.0;8.64

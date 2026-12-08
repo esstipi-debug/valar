@@ -1,0 +1,197 @@
+{
+  "action_items_count": 5,
+  "canonical_sha256": "457a9eff655c617cfeaf701cad9ec7785659498b617ed7648349053a9ea56cb1",
+  "erp_profile_requested": "auto",
+  "event_chain": {
+    "errors_count": 0,
+    "events_count": 3,
+    "valid": true
+  },
+  "generated_at_utc": "2026-12-08T11:28:35Z",
+  "input_seal": {
+    "canonical_sha256": "ab28f3ecb50d12d58b4448f1160d2e29b435d778a4e918f8cae9ef7a0b6e8612",
+    "inputs": [
+      {
+        "bytes": 299,
+        "file": "plantilla_cargos_cuenta_anon.csv",
+        "sha256": "8dde0e4e294c1e970d35f9d1847c54e138f94689133ebe5bc80e0404a71a47d5"
+      },
+      {
+        "bytes": 1044,
+        "file": "plantilla_facturas_consignacion_anon.csv",
+        "sha256": "516f7f216184e6b654c6f3b5f7362a94574cf1a01f0db387da779c7869345239"
+      },
+      {
+        "bytes": 392,
+        "file": "plantilla_precios_convenio_clinica_anon.csv",
+        "sha256": "f16e579cce9c7e155418bebe723e0cc05c8d4b40db8dbdd8637e4b7132b70d25"
+      },
+      {
+        "bytes": 649,
+        "file": "plantilla_uso_pabellon_anon.csv",
+        "sha256": "3ba2c4f091d1fcbb824dec99aa57f11b9e807047cb5f0e107180a95128bfc2f2"
+      }
+    ],
+    "schema": "valar-input-seal/1",
+    "sealed_at_utc": "2026-12-08T11:28:35Z"
+  },
+  "mode": "separate_3way",
+  "or_consignment": {
+    "agreed_prices_accounting": {
+      "erp_profile_resolved": "generic",
+      "quarantine_reasons": {},
+      "quarantined_details": [],
+      "quarantined_details_truncated": false,
+      "quarantined_rows": 0,
+      "raw_rows": 8,
+      "row_accounting_delta": "0",
+      "unconverted_foreign_currency_rows": 0,
+      "valid_rows": 8
+    },
+    "alerts": [
+      {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_3W_03",
+        "pabellon": "PAB_01",
+        "qty_billed_account": "0",
+        "qty_used_or": "1",
+        "sku": "PROTESIS_RODILLA_TI",
+        "unbilled_leakage_clp": "1850000"
+      },
+      {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_3W_04",
+        "pabellon": "PAB_03",
+        "qty_billed_account": "1",
+        "qty_used_or": "3",
+        "sku": "GRAPADORA_LINEAL_60MM",
+        "unbilled_leakage_clp": "480000"
+      },
+      {
+        "alert": "CONSIGNMENT_INVOICE_OVERCHARGE",
+        "case_id_anon": "CASE_3W_05",
+        "contract_unit_price_clp": "850000.00",
+        "invoice_id": "FAC-CONS-1005",
+        "invoiced_unit_price_clp": "960000.00",
+        "overcharge_clp": "220000",
+        "pabellon": "PAB_HEMO",
+        "qty_allocated_used": "2",
+        "sku": "STENT_CORONARIO_LIB"
+      },
+      {
+        "alert": "PHANTOM_VENDOR_INVOICE",
+        "case_id_anon": "CASE_3W_06",
+        "invoice_id": "FAC-CONS-1006B",
+        "pabellon": "PAB_02",
+        "phantom_billed_clp": "420000",
+        "phantom_qty": "1",
+        "qty_invoiced_vendor": "1",
+        "qty_used_or": "1",
+        "sku": "MALLA_TITANIO_15X15"
+      }
+    ],
+    "authorized_contract_value_clp": "7130000",
+    "by_currency": {
+      "CLP": {
+        "converted_to_clp": "true",
+        "rows": "8",
+        "unconverted_rows": "0",
+        "vendor_invoiced_clp": "7770000",
+        "vendor_invoiced_native": "7770000.00"
+      }
+    },
+    "canonical_sha256": "151e8e61732bdc93d934f3dc33efb10d23a89cf74caa68b9660f22d6b75afc50",
+    "conservation": {
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "vendor_invoice_delta": "0.00"
+    },
+    "erp_profiles_resolved": {
+      "account_charges": "generic",
+      "agreed_prices": "generic",
+      "or_usage": "generic",
+      "vendor_invoices": "generic"
+    },
+    "matched_case_sku_keys": 7,
+    "minor_or_discount_variance_clp": "0",
+    "mode": "separate_3way",
+    "no_contract_ref_invoiced_clp": "0",
+    "phantom_vendor_billed_clp": "420000",
+    "quarantine_reasons": {},
+    "quarantined_details": [],
+    "quarantined_details_truncated": false,
+    "quarantined_rows": 0,
+    "raw_rows": 21,
+    "schema": "valar-module-b3-or-consignment-3way/1",
+    "source_files": {
+      "account_charges": "plantilla_cargos_cuenta_anon.csv",
+      "agreed_prices": "plantilla_precios_convenio_clinica_anon.csv",
+      "or_usage": "plantilla_uso_pabellon_anon.csv",
+      "vendor_invoices": "plantilla_facturas_consignacion_anon.csv"
+    },
+    "table_accounting": {
+      "account_charges": {
+        "erp_profile_resolved": "generic",
+        "quarantine_reasons": {},
+        "quarantined_rows": 0,
+        "raw_rows": 6,
+        "row_accounting_delta": "0",
+        "unconverted_foreign_currency_rows": 0,
+        "valid_rows": 6
+      },
+      "or_usage": {
+        "erp_profile_resolved": "generic",
+        "quarantine_reasons": {},
+        "quarantined_rows": 0,
+        "raw_rows": 7,
+        "row_accounting_delta": "0",
+        "unconverted_foreign_currency_rows": 0,
+        "valid_rows": 7
+      },
+      "vendor_invoices": {
+        "erp_profile_resolved": "generic",
+        "quarantine_reasons": {},
+        "quarantined_rows": 0,
+        "raw_rows": 8,
+        "row_accounting_delta": "0",
+        "unconverted_foreign_currency_rows": 0,
+        "valid_rows": 8
+      }
+    },
+    "total_recoverable_or_exposure_clp": "2970000",
+    "total_vendor_invoiced_clp": "7770000",
+    "unbilled_or_capture_leakage_clp": "2330000",
+    "unconverted_foreign_currency_rows": 0,
+    "unlogged_bill_or_gap_alerts": [
+      {
+        "alert": "UNLOGGED_BILL_OR_GAP",
+        "case_id_anon": "CASE_3W_07",
+        "pabellon": "PAB_03",
+        "qty_billed_account": "2",
+        "qty_used_or": "1",
+        "sku": "SUTURA_MECANICA_CIRC",
+        "unlogged_or_gap_qty": "1"
+      }
+    ],
+    "unlogged_bill_or_gap_count": 1,
+    "valid_rows": 21,
+    "vendor_overcharge_clp": "220000"
+  },
+  "safe_staging_bundle_sha256": "c3d2322fad4b8f501d4aa4f7966e16180865d7958356ff646315d7c143da431c",
+  "safe_staging_drafts_count": 4,
+  "schema": "valar-consignment-audit/1",
+  "total_recoverable_exposure_clp": "2970000",
+  "workbook_artifact": {
+    "path": "informe_ejecutivo_consignacion.xlsx",
+    "rows_by_sheet": {
+      "Acciones_Recuperacion": 5,
+      "Brechas_Sin_Uso": 1,
+      "Cuarentena": 0,
+      "Hallazgos_OR": 4,
+      "Resumen": 19
+    },
+    "schema": "valar-xlsx-artifact/1",
+    "sha256": "3863c94e6cd3eb01900b28ec142e6f8963f4c80276f0ca78b11fe39316972ce4",
+    "sheets_count": 5
+  }
+}

@@ -1,0 +1,14 @@
+﻿org_id;tipo_hallazgo;prioridad;ambito;identificador;minutos_impacto;costo_estimado_clp;accion_sugerida;responsable_sugerido;estado
+;EMPTY_ASSIGNED_BLOCK;P1_CRITICA;2026-10-06/PAB_04/BLK_PM;BLK_PM;360;0;Liberar o reasignar bloque ocioso BLK_PM con 72h de antelacion (360 min sin uso).;Direccion Medica / Coordinacion Pabellon;PENDIENTE
+;SUSPENSION_INSUMO_CAJA_CONSIGNACION;P1_CRITICA;2026-10-05/PAB_02/BLK_AM;CASE_OR_008;90;0;Exigir verificacion T-120 de caja/insumo de consignacion para caso CASE_OR_008 (90 min perdidos).;Abastecimiento / Consignaciones;PENDIENTE
+;SUSPENSION_CEYE_ESTERILIZACION;P1_CRITICA;2026-10-05/PAB_01/BLK_AM;CASE_OR_003;50;0;Auditar liberacion CEYE y asegurar ciclo de esterilizacion T-180 para caso CASE_OR_003 (50 min perdidos).;Jefatura CEYE / Pabellon;PENDIENTE
+;FCOTS_LATE_START;P2_ALTA;2026-10-05/PAB_03/BLK_NOC;BLK_NOC;210;0;Corregir secuencia de ingreso primer caso en PAB_03 (atraso bruto 210 min, neto no suspendido 210 min vs tolerancia 10 min).;Enfermeria Pabellon / Anestesia;PENDIENTE
+;DBR_CEYE_BUFFER_BREACH;P2_ALTA;2026-10-05/PAB_01/BLK_AM;CASE_OR_003;110;0;Adelantar despacho de cajas esteriles CEYE para cumplir meta T-180 (caso CASE_OR_003: 70 min).;Jefatura CEYE;PENDIENTE
+;DBR_CEYE_BUFFER_BREACH;P2_ALTA;2026-10-05/PAB_02/BLK_AM;CASE_OR_006;90;0;Adelantar despacho de cajas esteriles CEYE para cumplir meta T-180 (caso CASE_OR_006: 90 min).;Jefatura CEYE;PENDIENTE
+;SUSPENSION_OTRA_OPERATIVA;P2_ALTA;2026-10-06/PAB_01/BLK_AM;CASE_OR_013;90;0;Revisar causa operativa y regla de relleno de tabla para caso CASE_OR_013 (90 min perdidos).;Coordinacion Pabellon;PENDIENTE
+;DBR_CONSIGNMENT_BUFFER_BREACH;P2_ALTA;2026-10-05/PAB_02/BLK_AM;CASE_OR_008;45;0;Adelantar recepcion y check de consignacion para cumplir meta T-120 (caso CASE_OR_008: 75 min).;Abastecimiento / Consignaciones;PENDIENTE
+;BLOCK_OVERTIME;P2_ALTA;2026-10-05/PAB_01/BLK_AM;BLK_AM;40;0;Ajustar programacion de duracion y corte de bloque BLK_AM (40 min de sobretiempo).;Coordinacion Pabellon / Control Gestion;PENDIENTE
+;TURNOVER_DELAY;P2_ALTA;2026-10-05/PAB_02/BLK_AM;BLK_AM_GAP_1;40;0;Estandarizar cuadrilla paralela de aseo y armado en recambio #1 (60 min netos vs alerta 45 min).;Enfermeria Pabellon / Aseo Clinico;PENDIENTE
+;FCOTS_LATE_START;P2_ALTA;2026-10-05/PAB_02/BLK_AM;BLK_AM;35;0;Corregir secuencia de ingreso primer caso en PAB_02 (atraso bruto 35 min, neto no suspendido 35 min vs tolerancia 10 min).;Enfermeria Pabellon / Anestesia;PENDIENTE
+;ANOMALY_DROP;P3_REVISION;2026-10-06/PAB_02;PAB_02;0;0;Verificar caida de 25.00% en minutos asignados de PAB_02 (480.00 -> 360.00 min).;Coordinacion Pabellon / Control Gestion;PENDIENTE
+;STALE_NODE;P3_REVISION;2026-10-06/PAB_04;PAB_04;0;0;Confirmar si pabellon PAB_04 estuvo cerrado o faltaron registros en fecha 2026-10-06.;Control Gestion / Pabellon;PENDIENTE

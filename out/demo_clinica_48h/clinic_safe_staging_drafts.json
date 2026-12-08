@@ -1,0 +1,170 @@
+{
+  "canonical_sha256": "7ec2ca09673eff5ca2ab67d07facfc8d4b7225dddd9487e4bdb0559db9be779e",
+  "drafts": [
+    {
+      "action_payload": {
+        "agreed_price_clp": "4500.00",
+        "alert": "OFF_CONTRACT_OVERPRICE",
+        "bodega": "BODEGA_PABELLON",
+        "orden_compra": "OC-2026-1001",
+        "overprice_clp": "65000",
+        "qty": "50",
+        "sku": "SUTURA_VICRYL_3_0",
+        "unit_price_clp": "5800.00"
+      },
+      "canonical_sha256": "9ea9ee3d66892ed6189d0fb4199517c6bc73be473bcb2864cdac608ca2269aea",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-001-2403204e",
+      "draft_type": "DISPUTE_OFF_CONTRACT_PO",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "BODEGA_PABELLON/SUTURA_VICRYL_3_0",
+      "summary": "Sobreprecio OC OC-2026-1001: +65000 CLP sobre convenio.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "agreed_price_clp": "4200.00",
+        "alert": "OFF_CONTRACT_OVERPRICE",
+        "bodega": "BODEGA_PABELLON",
+        "orden_compra": "OC-2026-1010",
+        "overprice_clp": "42000",
+        "qty": "60",
+        "sku": "MEROPENEM_1G_FA",
+        "unit_price_clp": "4900.00"
+      },
+      "canonical_sha256": "f17cf94e20c58338b4bdf805e4c18be6eea072af5b16cd4c43878125f27fcb47",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-002-2eea3cd5",
+      "draft_type": "DISPUTE_OFF_CONTRACT_PO",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "BODEGA_PABELLON/MEROPENEM_1G_FA",
+      "summary": "Sobreprecio OC OC-2026-1010: +42000 CLP sobre convenio.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "at_risk_units": "100",
+        "exposure_clp": "420000",
+        "from_site": "HOSP_ANON_01/FARMACIA_CENTRAL",
+        "sku": "MEROPENEM_1G_FA",
+        "to_days_of_supply": "5.00",
+        "to_site": "HOSP_ANON_02/BODEGA_PABELLON"
+      },
+      "canonical_sha256": "7ecd1300a39bdb1c6588880c4ac9e99141c7fbc3c4a83ca859e66782f8013bfb",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-003-9e3530a3",
+      "draft_type": "LATERAL_FEFO_TRANSFER",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "MEROPENEM_1G_FA",
+      "summary": "Trasladar 100 u desde HOSP_ANON_01/FARMACIA_CENTRAL a HOSP_ANON_02/BODEGA_PABELLON antes de vencimiento.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_ANON_03",
+        "pabellon": "PAB_01",
+        "qty_billed_account": "0",
+        "qty_used_or": "1",
+        "sku": "PROTESIS_RODILLA_TI",
+        "unbilled_leakage_clp": "1850000"
+      },
+      "canonical_sha256": "b7028b1825ac604083aa0b410317e1569e1c0c36e991da496afba15561bb4a04",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-004-6d9421e8",
+      "draft_type": "OR_UNBILLED_OR_CONSUMPTION",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_01/PROTESIS_RODILLA_TI",
+      "summary": "Conciliacion pabellon caso CASE_ANON_03: UNBILLED_OR_CONSUMPTION.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_ANON_04",
+        "pabellon": "PAB_03",
+        "qty_billed_account": "1",
+        "qty_used_or": "3",
+        "sku": "GRAPADORA_LINEAL_60MM",
+        "unbilled_leakage_clp": "480000"
+      },
+      "canonical_sha256": "c51ce42e68f11520611576eb7db4186a1e4fa7d381d0eeea4e7a1cf295afe89c",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-005-e51ad4fe",
+      "draft_type": "OR_UNBILLED_OR_CONSUMPTION",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_03/GRAPADORA_LINEAL_60MM",
+      "summary": "Conciliacion pabellon caso CASE_ANON_04: UNBILLED_OR_CONSUMPTION.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "CONSIGNMENT_INVOICE_OVERCHARGE",
+        "case_id_anon": "CASE_ANON_05",
+        "contract_unit_price_clp": "850000.00",
+        "invoiced_unit_price_clp": "960000.00",
+        "overcharge_clp": "220000",
+        "pabellon": "PAB_HEMO",
+        "sku": "STENT_CORONARIO_LIB"
+      },
+      "canonical_sha256": "6052683d78749a40a5cbdd2971484477c96081fd80e32fb098d3ddc9d239e64f",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-006-dfca60da",
+      "draft_type": "OR_CONSIGNMENT_INVOICE_OVERCHARGE",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_HEMO/STENT_CORONARIO_LIB",
+      "summary": "Conciliacion pabellon caso CASE_ANON_05: CONSIGNMENT_INVOICE_OVERCHARGE.",
+      "ttl_seconds": 900
+    },
+    {
+      "action_payload": {
+        "alert": "PHANTOM_VENDOR_INVOICE",
+        "case_id_anon": "CASE_ANON_06",
+        "pabellon": "PAB_02",
+        "phantom_billed_clp": "420000",
+        "qty_invoiced_vendor": "2",
+        "qty_used_or": "1",
+        "sku": "MALLA_TITANIO_15X15"
+      },
+      "canonical_sha256": "89437d78382a5a92e803de857cbe7260b9d114d3c5542f11b462511f12375bc4",
+      "created_at_utc": "2026-12-08T11:28:35Z",
+      "draft_id": "DRF-007-431cd1e9",
+      "draft_type": "OR_PHANTOM_VENDOR_INVOICE",
+      "expires_at_utc": "2026-12-08T11:43:35Z",
+      "human_boundary_notice": "FRONTERA HUMANA / SAFE-STAGING: borrador determinista solo-lectura; prohibida toda escritura directa en ERP, HIS o portal externo sin firma humana.",
+      "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+      "requires_human_signoff": true,
+      "schema": "valar-safe-staging-draft/1",
+      "scope": "PAB_02/MALLA_TITANIO_15X15",
+      "summary": "Conciliacion pabellon caso CASE_ANON_06: PHANTOM_VENDOR_INVOICE.",
+      "ttl_seconds": 900
+    }
+  ],
+  "drafts_count": 7,
+  "mode": "READ_ONLY_DRAFT_NO_AUTOWRITE",
+  "schema": "valar-clinic-safe-staging-bundle/1"
+}

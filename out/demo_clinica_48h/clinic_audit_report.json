@@ -1,0 +1,433 @@
+{
+  "action_items_count": 12,
+  "canonical_sha256": "5474196c0cb76b061b1d8826816fa31c510d285587e3d80a64658b197ba672f2",
+  "erp_profile_requested": "auto",
+  "event_chain": {
+    "errors_count": 0,
+    "events_count": 6,
+    "valid": true
+  },
+  "generated_at_utc": "2026-12-08T11:28:35Z",
+  "input_seal": {
+    "canonical_sha256": "11527d7ae763b65bb63583a6cbc9184e4033d3f16179be443ace7ec31fda72e2",
+    "inputs": [
+      {
+        "bytes": 1085,
+        "file": "plantilla_compras_clinica_anon.csv",
+        "sha256": "307a66feb2ee54b815d457abe06013525ac93f088b5bbac5b3acbf9c6bfedb04"
+      },
+      {
+        "bytes": 689,
+        "file": "plantilla_consignacion_pabellon_anon.csv",
+        "sha256": "1c56ca86ba05ae793bd0b60d5f466834913a4ec66f7d8d88205c6ffe8e02f4f6"
+      },
+      {
+        "bytes": 687,
+        "file": "plantilla_kardex_farmacia_ven_anon.csv",
+        "sha256": "c43e3f26ca18051e1985ca60f127ebd5fff569049531c789e0da30e9a8ed53a0"
+      },
+      {
+        "bytes": 1108,
+        "file": "plantilla_movimientos_kardex_anon.csv",
+        "sha256": "2966892a8c12568352a736e610fc9d3d73dd129c8047687edcbe4baa8f826025"
+      },
+      {
+        "bytes": 392,
+        "file": "plantilla_precios_convenio_clinica_anon.csv",
+        "sha256": "f16e579cce9c7e155418bebe723e0cc05c8d4b40db8dbdd8637e4b7132b70d25"
+      }
+    ],
+    "schema": "valar-input-seal/1",
+    "sealed_at_utc": "2026-12-08T11:28:35Z"
+  },
+  "kardex_fefo": {
+    "alerts": [
+      {
+        "alert": "EXPIRY_LATERAL_TRANSFER_CANDIDATE",
+        "at_risk_units": "100",
+        "bodega": "FARMACIA_CENTRAL",
+        "days_to_expiry": "12",
+        "exposure_clp": "420000",
+        "hospital_id": "HOSP_ANON_01",
+        "lot_id": "LOT-MER-2026A",
+        "sku": "MEROPENEM_1G_FA",
+        "ven_class": "ESSENTIAL"
+      },
+      {
+        "alert": "STOCKOUT_IMMINENT_VITAL",
+        "bodega": "FARMACIA_CENTRAL",
+        "days_of_supply": "5.00",
+        "hospital_id": "HOSP_ANON_01",
+        "sku": "NOREPINEFRINA_4MG_AMP",
+        "ven_class": "VITAL"
+      },
+      {
+        "alert": "EXPIRY_LATERAL_TRANSFER_CANDIDATE",
+        "at_risk_units": "180",
+        "bodega": "BODEGA_PABELLON",
+        "days_to_expiry": "20",
+        "exposure_clp": "135000",
+        "hospital_id": "HOSP_ANON_02",
+        "lot_id": "LOT-OME-2026A",
+        "sku": "OMEPRAZOL_40MG_FA",
+        "ven_class": "NON_ESSENTIAL"
+      }
+    ],
+    "canonical_sha256": "56e39ea7db5ece72fbeba2eabc8faa3d6df98eb79113a28cc74cfab1140042e3",
+    "conservation_delta": "0",
+    "conserved": true,
+    "erp_profile_resolved": "generic",
+    "kardex_explicit_demand_skus": 5,
+    "lateral_transfer_matches": [
+      {
+        "at_risk_units": "100",
+        "exposure_clp": "420000",
+        "from_site": "HOSP_ANON_01/FARMACIA_CENTRAL",
+        "sku": "MEROPENEM_1G_FA",
+        "to_days_of_supply": "5.00",
+        "to_site": "HOSP_ANON_02/BODEGA_PABELLON"
+      }
+    ],
+    "lots_evaluated": 7,
+    "movements_applied_skus": 0,
+    "movements_erp_profile_resolved": "generic",
+    "movements_source": "plantilla_movimientos_kardex_anon.csv",
+    "movements_window_days": 10,
+    "schema": "valar-module-b2-kardex-fefo/1",
+    "sku_summaries": [
+      {
+        "at_risk_expiry_units": "100",
+        "bodega": "FARMACIA_CENTRAL",
+        "consumable_before_expiry_units": "300",
+        "days_of_supply": "40.00",
+        "expired_units": "0",
+        "hospital_id": "HOSP_ANON_01",
+        "sku": "MEROPENEM_1G_FA",
+        "total_units": "400",
+        "ven_class": "ESSENTIAL"
+      },
+      {
+        "at_risk_expiry_units": "0",
+        "bodega": "FARMACIA_CENTRAL",
+        "consumable_before_expiry_units": "75",
+        "days_of_supply": "5.00",
+        "expired_units": "0",
+        "hospital_id": "HOSP_ANON_01",
+        "sku": "NOREPINEFRINA_4MG_AMP",
+        "total_units": "75",
+        "ven_class": "VITAL"
+      },
+      {
+        "at_risk_expiry_units": "0",
+        "bodega": "BODEGA_PABELLON",
+        "consumable_before_expiry_units": "150",
+        "days_of_supply": "18.75",
+        "expired_units": "0",
+        "hospital_id": "HOSP_ANON_02",
+        "sku": "CEFTRIAXONA_1G_FA",
+        "total_units": "150",
+        "ven_class": "ESSENTIAL"
+      },
+      {
+        "at_risk_expiry_units": "0",
+        "bodega": "BODEGA_PABELLON",
+        "consumable_before_expiry_units": "25",
+        "days_of_supply": "5.00",
+        "expired_units": "0",
+        "hospital_id": "HOSP_ANON_02",
+        "sku": "MEROPENEM_1G_FA",
+        "total_units": "25",
+        "ven_class": "ESSENTIAL"
+      },
+      {
+        "at_risk_expiry_units": "180",
+        "bodega": "BODEGA_PABELLON",
+        "consumable_before_expiry_units": "120",
+        "days_of_supply": "50.00",
+        "expired_units": "0",
+        "hospital_id": "HOSP_ANON_02",
+        "sku": "OMEPRAZOL_40MG_FA",
+        "total_units": "300",
+        "ven_class": "NON_ESSENTIAL"
+      }
+    ],
+    "source_csv": "plantilla_kardex_farmacia_ven_anon.csv",
+    "total_at_risk_expiry_units": "280",
+    "total_at_risk_exposure_clp": "555000",
+    "total_consumable_before_expiry_units": "670",
+    "total_expired_exposure_clp": "0",
+    "total_expired_units": "0",
+    "total_initial_units": "950"
+  },
+  "or_consignment": {
+    "alerts": [
+      {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_ANON_03",
+        "pabellon": "PAB_01",
+        "qty_billed_account": "0",
+        "qty_used_or": "1",
+        "sku": "PROTESIS_RODILLA_TI",
+        "unbilled_leakage_clp": "1850000"
+      },
+      {
+        "alert": "UNBILLED_OR_CONSUMPTION",
+        "case_id_anon": "CASE_ANON_04",
+        "pabellon": "PAB_03",
+        "qty_billed_account": "1",
+        "qty_used_or": "3",
+        "sku": "GRAPADORA_LINEAL_60MM",
+        "unbilled_leakage_clp": "480000"
+      },
+      {
+        "alert": "CONSIGNMENT_INVOICE_OVERCHARGE",
+        "case_id_anon": "CASE_ANON_05",
+        "contract_unit_price_clp": "850000.00",
+        "invoiced_unit_price_clp": "960000.00",
+        "overcharge_clp": "220000",
+        "pabellon": "PAB_HEMO",
+        "sku": "STENT_CORONARIO_LIB"
+      },
+      {
+        "alert": "PHANTOM_VENDOR_INVOICE",
+        "case_id_anon": "CASE_ANON_06",
+        "pabellon": "PAB_02",
+        "phantom_billed_clp": "420000",
+        "qty_invoiced_vendor": "2",
+        "qty_used_or": "1",
+        "sku": "MALLA_TITANIO_15X15"
+      }
+    ],
+    "authorized_contract_value_clp": "6820000",
+    "by_currency": {
+      "CLP": {
+        "converted_to_clp": "true",
+        "rows": "6",
+        "unconverted_rows": "0",
+        "vendor_invoiced_clp": "7460000",
+        "vendor_invoiced_native": "7460000.00"
+      }
+    },
+    "canonical_sha256": "1726fe1d55b44ba72a021603f4316361dd95ca30569e9418d5a308bcc6959238",
+    "conservation": {
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "vendor_invoice_delta": "0.00"
+    },
+    "erp_profile_resolved": "generic",
+    "minor_or_discount_variance_clp": "0",
+    "mode": "consolidated_1way",
+    "no_contract_ref_invoiced_clp": "0",
+    "phantom_vendor_billed_clp": "420000",
+    "quarantine_reasons": {},
+    "quarantined_details": [],
+    "quarantined_details_truncated": false,
+    "quarantined_rows": 0,
+    "raw_rows": 6,
+    "schema": "valar-module-b3-or-consignment/1",
+    "source_csv": "plantilla_consignacion_pabellon_anon.csv",
+    "source_file": "plantilla_consignacion_pabellon_anon.csv",
+    "total_recoverable_or_exposure_clp": "2970000",
+    "total_vendor_invoiced_clp": "7460000",
+    "unbilled_or_capture_leakage_clp": "2330000",
+    "unconverted_foreign_currency_rows": 0,
+    "unlogged_bill_or_gap_alerts": [],
+    "unlogged_bill_or_gap_count": 0,
+    "valid_rows": 6,
+    "vendor_overcharge_clp": "220000"
+  },
+  "pareto": {
+    "by_currency": {
+      "CLP": {
+        "clp_spend": "6539000",
+        "fx_rate": "1",
+        "native_spend": "6539000.00",
+        "rows": "10",
+        "status": "CONVERTED_TO_CLP"
+      }
+    },
+    "canonical_sha256": "d9e7ab6f7ea94b7d95dc4607f1bfddeb9dcd4000db59c4617c8780bff37b3601",
+    "clp_valid_rows": 10,
+    "conservation": {
+      "conserved": true,
+      "row_accounting_delta": "0",
+      "segment_spend_delta": "0.00",
+      "sku_spend_delta": "0.00"
+    },
+    "erp_profile_resolved": "generic",
+    "it_software_lines": 0,
+    "it_software_share_pct": "0.00",
+    "it_software_spend_clp": "0",
+    "quarantine_reasons": {},
+    "quarantined_details": [],
+    "quarantined_details_truncated": false,
+    "quarantined_rows": 0,
+    "raw_rows": 10,
+    "schema": "valar-module-b1-procurement-pareto/1",
+    "sku_pareto": {
+      "top_10pct": "21.79",
+      "top_10pct_count": "1/8",
+      "top_1pct": "21.79",
+      "top_1pct_count": "1/8",
+      "top_20pct": "21.79",
+      "top_20pct_count": "1/8",
+      "top_5pct": "21.79",
+      "top_5pct_count": "1/8"
+    },
+    "source_csv": "plantilla_compras_clinica_anon.csv",
+    "supplier_pareto": {
+      "top_10pct": "41.60",
+      "top_10pct_count": "1/5",
+      "top_20pct": "41.60",
+      "top_20pct_count": "1/5",
+      "top_5pct": "41.60",
+      "top_5pct_count": "1/5"
+    },
+    "top_segments": [
+      {
+        "label": "Segment_42",
+        "lines": 5,
+        "segment": "42",
+        "share_pct": "45.50",
+        "spend_clp": "2975000"
+      },
+      {
+        "label": "Segment_41",
+        "lines": 2,
+        "segment": "41",
+        "share_pct": "37.93",
+        "spend_clp": "2480000"
+      },
+      {
+        "label": "Segment_51",
+        "lines": 3,
+        "segment": "51",
+        "share_pct": "16.58",
+        "spend_clp": "1084000"
+      }
+    ],
+    "total_clp_spend": "6539000",
+    "unconverted_foreign_currency_rows": 0,
+    "unique_skus": 8,
+    "unique_suppliers": 5
+  },
+  "price_dispersion": {
+    "agreed_prices_erp_profile_resolved": "generic",
+    "agreed_prices_quarantine_reasons": {},
+    "agreed_prices_quarantined_details": [],
+    "agreed_prices_quarantined_details_truncated": false,
+    "agreed_prices_quarantined_rows": 0,
+    "buckets": {
+      "no_contract_ref_lines": 0,
+      "off_contract_overprice_lines": 2,
+      "pack_suspect_lines": 0,
+      "pack_vetoed_lines": 1,
+      "unconverted_foreign_currency_lines": 0,
+      "within_tolerance_lines": 7
+    },
+    "by_currency": {
+      "CLP": {
+        "clp_total": "6539000",
+        "fx_rate": "1",
+        "lines": 10,
+        "native_total": "6539000.00",
+        "status": "CONVERTED_TO_CLP"
+      }
+    },
+    "canonical_sha256": "e1402f198dd7e244d21aa4f0ab7cae29f4e510fa1ae322938c94b64a89775188",
+    "conservation": {
+      "clp_bucket_delta": "0.00",
+      "conserved": true,
+      "row_accounting_delta": "0"
+    },
+    "cross_bodega_dispersion_alerts": [
+      {
+        "alert": "CROSS_BODEGA_PRICE_DISPERSION",
+        "bodegas_count": "2",
+        "currency": "CLP",
+        "max_unit_price": "4900.00",
+        "max_unit_price_clp": "4900.00",
+        "min_unit_price": "4200.00",
+        "min_unit_price_clp": "4200.00",
+        "sku": "MEROPENEM_1G_FA",
+        "spread_pct": "16.67"
+      },
+      {
+        "alert": "CROSS_BODEGA_PRICE_DISPERSION",
+        "bodegas_count": "2",
+        "currency": "CLP",
+        "max_unit_price": "5800.00",
+        "max_unit_price_clp": "5800.00",
+        "min_unit_price": "4500.00",
+        "min_unit_price_clp": "4500.00",
+        "sku": "SUTURA_VICRYL_3_0",
+        "spread_pct": "28.89"
+      }
+    ],
+    "erp_profile_resolved": "generic",
+    "off_contract_alerts": [
+      {
+        "agreed_price_clp": "4500.00",
+        "alert": "OFF_CONTRACT_OVERPRICE",
+        "bodega": "BODEGA_PABELLON",
+        "orden_compra": "OC-2026-1001",
+        "overprice_clp": "65000",
+        "qty": "50",
+        "sku": "SUTURA_VICRYL_3_0",
+        "unit_price_clp": "5800.00"
+      },
+      {
+        "agreed_price_clp": "4200.00",
+        "alert": "OFF_CONTRACT_OVERPRICE",
+        "bodega": "BODEGA_PABELLON",
+        "orden_compra": "OC-2026-1010",
+        "overprice_clp": "42000",
+        "qty": "60",
+        "sku": "MEROPENEM_1G_FA",
+        "unit_price_clp": "4900.00"
+      }
+    ],
+    "pack_suspect_alerts": [],
+    "pack_veto_alerts": [
+      {
+        "agreed_price_clp": "1200.00",
+        "alert": "PACK_MISMATCH_VETO",
+        "bodega": "URGENCIA",
+        "orden_compra": "OC-2026-1005",
+        "ratio": "20.00",
+        "sku": "CATETER_VENOSO_18G",
+        "unit_price_clp": "24000.00"
+      }
+    ],
+    "quarantine_reasons": {},
+    "quarantined_details": [],
+    "quarantined_details_truncated": false,
+    "quarantined_rows": 0,
+    "raw_rows": 10,
+    "schema": "valar-module-b1b-price-dispersion/1",
+    "source_csv": "plantilla_compras_clinica_anon.csv",
+    "suspect_pack_overprice_clp": "0",
+    "total_off_contract_overprice_clp": "107000",
+    "total_valid_clp": "6539000",
+    "valid_po_lines": 10
+  },
+  "safe_staging_bundle_sha256": "7ec2ca09673eff5ca2ab67d07facfc8d4b7225dddd9487e4bdb0559db9be779e",
+  "safe_staging_drafts_count": 7,
+  "schema": "valar-clinic-48h-audit/1",
+  "total_recoverable_exposure_clp": "3632000",
+  "workbook_artifact": {
+    "path": "informe_ejecutivo_clinica_48h.xlsx",
+    "rows_by_sheet": {
+      "Acciones_Recuperacion": 12,
+      "Consignacion_OR": 4,
+      "Cuarentena": 0,
+      "Empaques_Sospechosos": 1,
+      "Kardex_FEFO": 4,
+      "Resumen": 31,
+      "Sobreprecios": 4
+    },
+    "schema": "valar-xlsx-artifact/1",
+    "sha256": "4434209e2366b5b35ed5108002d12a90482ed826996e506cf143dd5e67e6991a",
+    "sheets_count": 7
+  }
+}

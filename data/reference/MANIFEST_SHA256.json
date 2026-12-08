@@ -1,0 +1,65 @@
+{
+  "datasets": {
+    "deis_rem20_chile_2025_2026.csv": {
+      "bytes": 1195692,
+      "period_max": "2026-10",
+      "period_min": "2025-01",
+      "row_count": 6730,
+      "servicios_salud": [
+        {
+          "cod_sss": "06",
+          "glosa_sss": "Valparaíso San Antonio",
+          "rows": 670
+        },
+        {
+          "cod_sss": "09",
+          "glosa_sss": "Metropolitano Norte",
+          "rows": 610
+        },
+        {
+          "cod_sss": "10",
+          "glosa_sss": "Metropolitano Occidente",
+          "rows": 1118
+        },
+        {
+          "cod_sss": "11",
+          "glosa_sss": "Metropolitano Central",
+          "rows": 768
+        },
+        {
+          "cod_sss": "12",
+          "glosa_sss": "Metropolitano Oriente",
+          "rows": 846
+        },
+        {
+          "cod_sss": "13",
+          "glosa_sss": "Metropolitano Sur",
+          "rows": 1083
+        },
+        {
+          "cod_sss": "14",
+          "glosa_sss": "Metropolitano Sur Oriente",
+          "rows": 1034
+        },
+        {
+          "cod_sss": "23",
+          "glosa_sss": "Osorno",
+          "rows": 601
+        }
+      ],
+      "sha256": "a6c4425f8f8d2657b24e010bae2ce6d1cbbfce989e9c9a26c39793f3e40c75cd",
+      "source_url": "https://datos.gob.cl/dataset/a756323f-85ba-4759-87dc-f5d5e63868cc/resource/657cc933-eac8-4bfc-b004-c4d6dcd988a8/download/indicadores_rem20_20261125.csv",
+      "unique_hospitals": 47
+    },
+    "proofs/core_modularity_proof.json": {
+      "bytes": 9883,
+      "description": "Preserved zero-core-edit modularity proof covering DEIS REM-20 intra-hospital flow and 29,039 public hospital procurement PO lines",
+      "raw_rows_pareto": 29039,
+      "schema": "valar-core-modularity-proof/1",
+      "sha256": "25158d386cfd6b87d367e5481d74f025256a4aca9b0058860c2a542913c8599e"
+    }
+  },
+  "retrieved_at_utc": "2026-12-01T08:47:09Z",
+  "schema": "valar-reference-manifest/1",
+  "sealed_at_utc": "2026-12-07T22:13:00Z"
+}
